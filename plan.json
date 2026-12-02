@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-02",
  "recommended_day": "D",
  "warmup": [
   {
@@ -50,67 +50,96 @@
  ],
  "days": {
   "A": {
-   "date": "2026-11-24",
    "day_type": "A",
-   "session_notes": "Back-off shoulder press now splits: 60 then 55 (set 2 gave 6 at 60). Pulldown 55, side bend 25, preacher starts at 40. Shoulder press top holds at 70, pec deck 40. Leg curl was not logged last time, holds at 50. Pulldown: elbows to the back pockets, stop the set when form breaks. Warm-up stays: hips, knees, hamstrings.",
+   "session_notes": "Chest + quads. WRIST VERSION (right wrist, until the doctor clears it). Pin-stack machines and cable cuffs only: no plates, no dumbbells, no bar, no gripping with the right hand, no weight on the right palm. Pull every pin with your LEFT hand. Pain rule: any wrist pain during a set = stop that exercise; for arm work, carry on with the left arm only (training it still slows strength loss in the right). Warm-up: no weight on the right hand. Lunge pulses with hands on the front knee, rock-back on forearms, deep squat holding on with the left hand, 90/90 push-up left hand only. Keep every set hard (RPE 8-9): effort keeps muscle, the lighter load does not cost it.",
    "exercises": [
     {
-     "name": "Shoulder Press - top set",
-     "target_sets": 1,
-     "target_reps": "5",
-     "target_weight_kg": 70,
-     "rest_sec": 150,
-     "notes": "Machine: 70x5 at RPE 9 on 11-23 -> hold 70 until it is RPE 7, then 75. Barbell/DB variants: weights do not carry.",
+     "name": "Pec Deck Fly",
+     "target_sets": 3,
+     "target_reps": "12",
+     "target_weight_kg": 40,
+     "rest_sec": 75,
+     "notes": "Forearms on the pads, hands open. 40 x 12 at RPE 9 last time, so hold 40. Pec deck stack: 40 -> 47.",
      "variants": [
-      "Machine shoulder press",
-      "Barbell OHP in rack",
-      "Seated DB press"
+      "Pec deck"
      ]
     },
     {
-     "name": "Shoulder Press - back-off",
-     "target_sets": 2,
-     "target_reps": "8",
-     "target_weight_kg": 60,
-     "rest_sec": 90,
-     "notes": "Machine: 60 gave 8 then 6 at RPE 10 on 11-23. Different weight per set (your idea, and right): set 1 stays 60 x 8, set 2 drops to 55 x 8. When set 2 at 55 is RPE 8 or less, move it back to 60.",
+     "name": "Leg Extension",
+     "target_sets": 3,
+     "target_reps": "12",
+     "target_weight_kg": null,
+     "rest_sec": 75,
+     "notes": "Pick a weight for 12 at RPE 8-9 (no history yet). Hold the seat handles with the LEFT hand only. 2 s squeeze at the top. Right knee: stop short of any pinch at the bottom.",
      "variants": [
-      "Machine shoulder press",
-      "Barbell OHP in rack",
-      "Seated DB press"
-     ],
-     "sets": [
-      {
-       "weight_kg": 60
-      },
-      {
-       "weight_kg": 55
-      }
+      "Leg extension machine"
+     ]
+    },
+    {
+     "name": "Cuff Single-arm Pulldown",
+     "target_sets": 2,
+     "target_reps": "12",
+     "target_weight_kg": null,
+     "rest_sec": 75,
+     "notes": "Ankle strap (cuff) from the cable station, wrapped round the FOREARM just below the elbow. Right hand stays open and loose, it carries nothing. Pull the pin and clip the strap with your left hand. Sit at the pulldown or a high cable, drive the ELBOW down to your side. Pick a weight for 12 at RPE 8-9, same weight both arms. Reps are per side.",
+     "variants": [
+      "High cable, cuff on forearm"
      ]
     },
     {
      "name": "Seated Leg Curl",
      "target_sets": 3,
-     "target_reps": "10",
+     "target_reps": "12",
      "target_weight_kg": 50,
      "rest_sec": 90,
-     "notes": "50x10 all three at RPE 8 on 11-16 (you went past the 45 target) -> 50 is the target now, 55 once it is RPE 7. Lean the torso forward so the hamstrings start long. 2 s on the way up. Let the right knee set how far you curl; the stretched part at the top matters more than the squeeze.",
+     "notes": "50 x 12 x 3 at RPE 9 on 11-27, so hold 50. Left hand on the handle, right hand rests on the thigh pad.",
      "variants": [
       "Seated leg curl",
       "Lying leg curl"
      ]
     },
     {
-     "name": "Lat Pulldown",
+     "name": "45 Deg Side Bend (bodyweight)",
+     "target_sets": 2,
+     "target_reps": "15",
+     "target_weight_kg": 0,
+     "rest_sec": 60,
+     "notes": "On the 45 deg roman chair, side-on, arms crossed on the chest. Bend down slowly, lift with the side of the waist. No weight held."
+    },
+    {
+     "name": "Cuff Cable Curl (drop set)",
      "target_sets": 3,
-     "target_reps": "10",
-     "target_weight_kg": 55,
-     "rest_sec": 90,
-     "notes": "50x10 all three, clean, RPE 8 on 11-23 -> back to 55. If form breaks before 10, stop the set there and stay at 55 next time. Full stretch at the top every rep: the lats are a big part of how wide your ribcage looks. Lower lats (the back part of your side): drive the elbows down toward your back pockets, not behind you.",
+     "target_reps": "to failure",
+     "target_weight_kg": null,
+     "rest_sec": 0,
+     "notes": "Ankle strap (cuff) from the cable station, wrapped round the FOREARM halfway down the forearm, on the muscle, never over the wrist bone. Right hand stays open and loose, it carries nothing. Pull the pin and clip the strap with your left hand. Curl to failure, drop the pin one big step (25-30%), again, again. Left arm first, then right at the same weights. Right wrist protests = left only."
+    }
+   ],
+   "date": "2026-12-02"
+  },
+  "B": {
+   "day_type": "B",
+   "session_notes": "Glutes. WRIST VERSION (right wrist, until the doctor clears it). Pin-stack machines and cable cuffs only: no plates, no dumbbells, no bar, no gripping with the right hand, no weight on the right palm. Pull every pin with your LEFT hand. Pain rule: any wrist pain during a set = stop that exercise; for arm work, carry on with the left arm only (training it still slows strength loss in the right). Warm-up: no weight on the right hand. Lunge pulses with hands on the front knee, rock-back on forearms, deep squat holding on with the left hand, 90/90 push-up left hand only. Keep every set hard (RPE 8-9): effort keeps muscle, the lighter load does not cost it.",
+   "exercises": [
+    {
+     "name": "Hip Abduction",
+     "target_sets": 3,
+     "target_reps": "15",
+     "target_weight_kg": null,
+     "rest_sec": 75,
+     "notes": "Machine where you spread the legs. Pick a weight for 15 at RPE 8-9. Lean the torso forward ~30 deg and hold 1 s wide: that shifts it from the side of the hip toward the glute itself.",
      "variants": [
-      "Cable lat pulldown",
-      "Plate loaded pulldown"
+      "Lean forward (glute bias)",
+      "Upright"
      ]
+    },
+    {
+     "name": "45 Back Extension (stop at neutral)",
+     "target_sets": 3,
+     "target_reps": "15",
+     "target_weight_kg": 0,
+     "rest_sec": 90,
+     "notes": "Bodyweight, arms crossed on the chest (no plate now). Toes out, upper back rounded, squeeze the glutes, STOP at neutral, never arch. Make it harder with a 2 s hold at the top and a 3 s lowering, not with weight."
     },
     {
      "name": "Pec Deck Fly",
@@ -118,500 +147,238 @@
      "target_reps": "12",
      "target_weight_kg": 40,
      "rest_sec": 75,
-     "notes": "2 sets. Stack goes 40 -> 47 (7 kg steps, no 45). 40x12 both sets at RPE 9 on 11-23 -> hold. When both are RPE 8 or less, set 1 goes to 47 and set 2 stays 40; set 2 follows once set 1 hits 12 at 47.",
+     "notes": "Forearms on the pads, hands open. 40 x 12 at RPE 9 last time, so hold 40. Pec deck stack: 40 -> 47.",
      "variants": [
-      "Pec deck",
-      "Cable fly"
+      "Pec deck"
      ]
     },
     {
-     "name": "Side Bend",
+     "name": "Cuff Single-arm Cable Row",
      "target_sets": 2,
      "target_reps": "12",
-     "unit": "reps/side",
-     "target_weight_kg": 25,
-     "rest_sec": 60,
-     "notes": "NEW, obliques. One DB, free hand on your head. Lower toward the bell slowly (2 s), come up until you lean a little past vertical the other way. No twisting, no leaning back. 22.5x12 both sides at RPE 8 on 11-23 -> 25 kg DB. Any back twinge: stop the exercise and tell me. 45 deg version: bodyweight, hip on the pad, same rules.",
-     "variants": [
-      "DB side bend",
-      "45 deg side bend (roman chair)",
-      "Cable side bend"
-     ]
+     "target_weight_kg": null,
+     "rest_sec": 75,
+     "notes": "Ankle strap (cuff) from the cable station, wrapped round the FOREARM just below the elbow. Right hand stays open and loose, it carries nothing. Pull the pin and clip the strap with your left hand. Low cable, pull the elbow back to the hip (lower lats, same line as your single-arm row). Pick a weight for 12 at RPE 8-9. Reps are per side."
     },
     {
-     "name": "Machine Preacher Curl (drop set)",
+     "name": "Cable Glute Kickback",
+     "target_sets": 2,
+     "target_reps": "12",
+     "target_weight_kg": null,
+     "rest_sec": 60,
+     "notes": "Ankle strap on the ankle, LEFT hand holds the frame. Lean forward so the hip starts bent (stretch = lower glute), kick back to straight, no arch. Pick a weight for 12. Reps are per side."
+    },
+    {
+     "name": "Machine Lateral Raise (drop set)",
      "target_sets": 3,
      "target_reps": "to failure",
-     "target_weight_kg": 40,
+     "target_weight_kg": null,
      "rest_sec": 0,
-     "notes": "First drop hit 12 at 35 on 11-23 -> start back at 40, then 25, then 15. All to failure. If the first drop is under 10 at 40, go back to 35.",
+     "notes": "Arm-pad machine: pads on the outside of the upper arms, hands open or off the handles. Failure, one big drop, again, again. No such machine there: cable lateral raise with the cuff on the forearm.",
      "variants": [
-      "Machine preacher",
-      "DB/EZ on preacher bench",
-      "Cable curl"
-     ],
-     "sets": [
-      {
-       "weight_kg": 40
-      },
-      {
-       "weight_kg": 25
-      },
-      {
-       "weight_kg": 15
-      }
+      "Arm-pad machine",
+      "Cable, cuff on forearm"
      ]
     }
-   ]
-  },
-  "B": {
-   "date": "2026-11-24",
-   "day_type": "B",
-   "session_notes": "Bench top 80 now for 4 reps, back-off set 1 up to 67.5, reverse hack 30 -> 35 (2x8), hip thrust holds at 40 (RPE 9), cable row starts at 15. Hip Thrust stays 2nd, right after bench: it is your main glute lift. Short on time: cut the row, never the hip thrust.",
-   "exercises": [
-    {
-     "name": "Plate Loaded Bench Press - top set",
-     "target_sets": 1,
-     "target_reps": "4",
-     "target_weight_kg": 80,
-     "rest_sec": 180,
-     "notes": "80x3 at RPE 8 on 11-24 (was RPE 9 on 11-18). Now 80x4: earn the 4th rep before the jump to 85 (+2.5 per side, no 1.25 plates).",
-     "variants": [
-      "Plate loaded bench",
-      "Chest press machine",
-      "Smith flat bench"
-     ]
-    },
-    {
-     "name": "Plate Loaded Bench Press - back-off",
-     "target_sets": 2,
-     "target_reps": "7",
-     "target_weight_kg": 67.5,
-     "rest_sec": 120,
-     "notes": "62.5x7 both sets, RPE 7 on 11-24. Plate step is +5, so per-set: set 1 goes to 67.5 x 7, set 2 stays 62.5 x 7. When set 1 at 67.5 is RPE 8 or less, move set 2 up too. First rep of each set paused 2 s.",
-     "variants": [
-      "Plate loaded bench",
-      "Chest press machine",
-      "Smith flat bench"
-     ],
-     "sets": [
-      {
-       "weight_kg": 67.5
-      },
-      {
-       "weight_kg": 62.5
-      }
-     ]
-    },
-    {
-     "name": "Hip Thrust",
-     "target_sets": 3,
-     "target_reps": "12",
-     "target_weight_kg": 40,
-     "rest_sec": 90,
-     "notes": "40x12 x3 at RPE 9 on 11-24 (you went above the 35 target). Hold 40 until it is RPE 8 or less, then 45. Chin tucked, shins vertical at the top, tuck the pelvis and squeeze 2 s, stop at neutral.",
-     "variants": [
-      "Barbell hip thrust",
-      "Hip thrust machine / glute drive",
-      "Smith hip thrust"
-     ],
-     "variant_targets": {
-      "Hip thrust machine / glute drive": {
-       "target_sets": 3,
-       "target_reps": "12",
-       "target_weight_kg": 40,
-       "notes": "No recent log: 40 is a starting guess, adjust on set 1 and log what you used. Chin tucked, squeeze 2 s at the top, stop at neutral."
-      }
-     }
-    },
-    {
-     "name": "Squat Machine",
-     "target_sets": 2,
-     "target_reps": "8",
-     "rest_sec": 120,
-     "notes": "30x10 both sets at RPE 7 on 11-24 -> 35, back to 8 reps. Build to 2x10 at 35, then 40 and back to 8.",
-     "variants": [
-      "Reverse hack squat",
-      "Hack squat",
-      "Barbell box squat"
-     ],
-     "variant_targets": {
-      "Hack squat": {
-       "target_sets": 2,
-       "target_reps": "8",
-       "target_weight_kg": 25,
-       "notes": "20x8 at RPE 6 on 10-29 -> 25 (+2.5 per side)."
-      }
-     },
-     "target_weight_kg": 35
-    },
-    {
-     "name": "Seated Row",
-     "target_sets": 2,
-     "target_reps": "12",
-     "target_weight_kg": 15,
-     "unit": "reps/side",
-     "rest_sec": 60,
-     "variants": [
-      "Single-arm cable row to hip",
-      "Machine seated row",
-      "Chest-supported T-bar row"
-     ],
-     "variant_targets": {
-      "Machine seated row": {
-       "target_sets": 3,
-       "target_reps": "12",
-       "target_weight_kg": 20,
-       "notes": "20x12 (3rd set not logged 11-18). Hold at 20 (your cap)."
-      }
-     },
-     "notes": "NEW 11-24, for the back part of your side: this row works the LOWER lats, which attach on the hip bone and the low back. Low cable, one handle, seated or half-kneeling. Start long with the shoulder pulled forward, then drive the ELBOW back and DOWN to your hip pocket, not up to the armpit. Torso stays square, no twisting to finish (that makes the obliques work too). 2 s back to the stretch. First log 11-24: 15x12 per side at RPE 9. Hold 15 until it is RPE 8 or less, then 20. 2 sets per side, so it costs about the same time as the 3 machine sets. Still the first thing to cut when short on time."
-    },
-    {
-     "name": "Cable Woodchop",
-     "target_sets": 2,
-     "target_reps": "12",
-     "unit": "reps/side",
-     "target_weight_kg": 24,
-     "rest_sec": 60,
-     "notes": "High to low. Your call 11-18: stay at 18-24 until the technique is solid. Turn through the ribs, back heel pivots, hips quiet.",
-     "variants": [
-      "High-to-low cable woodchop",
-      "Low-to-high cable woodchop"
-     ],
-     "variant_targets": {
-      "Low-to-high cable woodchop": {
-       "target_sets": 2,
-       "target_reps": "12",
-       "target_weight_kg": 24,
-       "notes": "30 then 24 at RPE 9 on 11-18. Your call: stay at 18-24 until the technique is solid."
-      }
-     }
-    },
-    {
-     "name": "Lying Incline DB Curl (drop set)",
-     "target_sets": 3,
-     "target_reps": "to failure",
-     "target_weight_kg": 12.5,
-     "rest_sec": 0,
-     "notes": "Done 11-24: 10, 10, 14 reps to failure (loads not logged, assumed 12.5 -> 7.5 -> 5). Hold 12.5 -> 7.5 -> 5; log the loads next time.",
-     "sets": [
-      {
-       "weight_kg": 12.5
-      },
-      {
-       "weight_kg": 7.5
-      },
-      {
-       "weight_kg": 5
-      }
-     ]
-    }
-   ]
+   ],
+   "date": "2026-12-02"
   },
   "C": {
-   "date": "2026-11-24",
    "day_type": "C",
-   "session_notes": "Back extension +2.5 (7.5); pull-up top holds at 10 (RPE 8), DB incline holds at 22.5 (3x10 but RPE 10), woodchop holds at 24 (RPE 6, next stack step unconfirmed), hammer curl holds at 15 (RPE 8). Low-to-high woodchop: yes, it is already a listed variant; it hits the obliques from the other direction, so swapping it in some weeks is fine (log it as its own variant). Back extension is glute-biased (toes out, upper back rounded) and is your lower-glute builder. Wrist + reverse curl still go in the back extension rests.",
+   "session_notes": "Back + hamstrings. WRIST VERSION (right wrist, until the doctor clears it). Pin-stack machines and cable cuffs only: no plates, no dumbbells, no bar, no gripping with the right hand, no weight on the right palm. Pull every pin with your LEFT hand. Pain rule: any wrist pain during a set = stop that exercise; for arm work, carry on with the left arm only (training it still slows strength loss in the right). Warm-up: no weight on the right hand. Lunge pulses with hands on the front knee, rock-back on forearms, deep squat holding on with the left hand, 90/90 push-up left hand only. Keep every set hard (RPE 8-9): effort keeps muscle, the lighter load does not cost it.",
    "exercises": [
     {
-     "name": "Pull-Up Parallel Close Grip - top set",
-     "target_sets": 1,
-     "target_reps": "5",
-     "target_weight_kg": 10,
-     "rest_sec": 90,
-     "notes": "+7.5 x5 was RPE 7 on 11-21, so +2.5 to 10. Stop the set AND the exercise on any catch in the back."
-    },
-    {
-     "name": "Pull-Up Parallel Close Grip - back-off",
-     "target_sets": 2,
-     "target_reps": "5",
-     "target_weight_kg": 0,
-     "rest_sec": 90,
-     "notes": "Bodyweight 2x5 (RPE 7 on 11-21). Holds while the top set climbs."
-    },
-    {
-     "name": "45 Back Extension (stop at neutral)",
+     "name": "Cuff Single-arm Pulldown",
      "target_sets": 3,
      "target_reps": "12",
-     "target_weight_kg": 7.5,
-     "rest_sec": 90,
-     "notes": "NOW GLUTE-BIASED: toes turned out ~30 deg, pad just below the hip crease, upper back slightly rounded, chin tucked. Drive your hips into the pad with the glutes to come up, STOP AT NEUTRAL, never arch. 3x12 with 5 kg was RPE 8 on 11-30, so hold a 7.5 kg plate for 3x12. Wrist + reverse curl superset in these rests."
-    },
-    {
-     "name": "DB Incline Bench Press",
-     "target_sets": 3,
-     "target_reps": "10",
-     "target_weight_kg": 22.5,
-     "rest_sec": 90,
-     "notes": "Holds at 22.5: 10/10/9 at RPE 10 on 11-21. Go for 3x10 clean before adding. If this gym tops out at 20 kg DBs, stay at 20 and go for 3x12.",
+     "target_weight_kg": null,
+     "rest_sec": 75,
+     "notes": "Ankle strap (cuff) from the cable station, wrapped round the FOREARM just below the elbow. Right hand stays open and loose, it carries nothing. Pull the pin and clip the strap with your left hand. Elbow down to the side. Same weight both arms. Reps are per side.",
      "variants": [
-      "DB incline",
-      "Incline press machine",
-      "Smith incline"
-     ]
-    },
-    {
-     "name": "Cable Woodchop",
-     "target_sets": 3,
-     "target_reps": "12",
-     "unit": "reps/side",
-     "target_weight_kg": 24,
-     "rest_sec": 60,
-     "notes": "NEW, replaces the Pallof press (a hold builds less muscle than a moving lift). High to low, arms long, turn through the ribs, back heel pivots, no arching, 2 s back up. 24 x12 on all three sets was RPE 8 on 11-21: holds at 24 until the next stack step is confirmed. Log the stack number.",
-     "variants": [
-      "High-to-low cable woodchop",
-      "Low-to-high cable woodchop"
-     ]
-    },
-    {
-     "name": "Hammer Curl",
-     "target_sets": 3,
-     "target_reps": "10",
-     "target_weight_kg": 15,
-     "rest_sec": 60,
-     "notes": "Finisher, straight sets. 17.5 stalled twice (8/8/8 at RPE 10, bad form on 11-15) -> 15 x 10 with clean form. 3x10 at 15 was RPE 9 on 11-21, holds. Back to 17.5 when all three sets hit 12.",
-     "variants": [
-      "DB",
-      "Rope cable"
-     ]
-    }
-   ]
-  },
-  "D": {
-   "date": "2026-11-24",
-   "day_type": "D",
-   "session_notes": "Hip thrust 40 -> 45, dip 5 -> 7.5, lateral raise first drop 7.5 -> 10; seated leg curl 50 and reverse pec deck 19 hold (RPE 9), suitcase holds 30 x 75 s (RPE 9). 11-27: you switched to seated leg curl (lying pulled hair/skin, no full range) and reverse pec deck (more rear delt than face pull); both now have their own targets. Hip thrust - heavy is 3 x 8 here vs 3 x 12 on B, leave at least one day between B and D so the glutes recover. Lying Leg Curl alternates with Face Pull (curl set, face pull set, back).",
-   "exercises": [
-    {
-     "name": "Hip Thrust - heavy",
-     "target_sets": 3,
-     "target_reps": "8",
-     "target_weight_kg": 45,
-     "rest_sec": 120,
-     "notes": "40 x 10/10/10 at RPE 8 (target 8) -> 45. Second glute day, heavier and fewer reps than B (B is 3 x 12). Chin tucked, shins vertical at the top, tuck the pelvis, 1 s squeeze, stop at neutral, no arching.",
-     "variants": [
-      "Barbell hip thrust",
-      "Smith hip thrust",
-      "Hip thrust machine / glute drive"
-     ]
-    },
-    {
-     "name": "Weighted Dip",
-     "target_sets": 3,
-     "target_reps": "8",
-     "target_weight_kg": 7.5,
-     "rest_sec": 90,
-     "notes": "5 kg 3x8 at RPE 7 -> 7.5. Stop at ~90 degrees elbow, slight forward lean.",
-     "variants": [
-      "Weighted dip",
-      "Seated dip machine"
+      "High cable, cuff on forearm"
      ]
     },
     {
      "name": "Lying Leg Curl",
      "target_sets": 3,
-     "target_reps": "10-12",
+     "target_reps": "12",
      "target_weight_kg": null,
-     "rest_sec": 60,
-     "notes": "NEW 11-20: second hamstring day. Alternate with Face Pull below: curl set, face pull set, back to the curl. No load yet: pick one for 10-12 at about RPE 7 (stop 2-3 reps short), the next plan starts from what you log. Hips pressed into the pad, 2 s on the way down. If the hamstrings are still sore from A, do 2 sets.",
+     "rest_sec": 90,
+     "notes": "Pick a weight for 12 at RPE 8-9 (seated was 50, lying runs lighter). Forearms on the pad, hands do not grip.",
      "variants": [
       "Lying leg curl",
       "Seated leg curl"
-     ],
-     "variant_targets": {
-      "Seated leg curl": {
-       "target_sets": 3,
-       "target_reps": "10-12",
-       "target_weight_kg": 50,
-       "notes": "First log 11-27: 50 x 12/12/12 at RPE 9. Hold 50 until the last set is RPE 8 or less. Lean back slightly (you feel it nearer the glutes), 2 s on the way down."
-      }
-     }
+     ]
     },
     {
-     "name": "Face Pull",
+     "name": "Leg Extension",
      "target_sets": 3,
      "target_reps": "12",
-     "target_weight_kg": 45,
-     "rest_sec": 60,
-     "notes": "40x12 was RPE 7 -> 45 (you have used 45 before). Alternate with the Lying Leg Curl above.",
+     "target_weight_kg": null,
+     "rest_sec": 75,
+     "notes": "Pick a weight for 12 at RPE 8-9 (no history yet). Hold the seat handles with the LEFT hand only. 2 s squeeze at the top. Right knee: stop short of any pinch at the bottom.",
      "variants": [
-      "Cable rope face pull",
-      "Reverse pec deck"
-     ],
-     "variant_targets": {
-      "Reverse pec deck": {
-       "target_sets": 3,
-       "target_reps": "12",
-       "target_weight_kg": 19,
-       "notes": "First log 11-27: 19 x 12/12/12 at RPE 9. Hold 19 until the last set is RPE 8 or less."
-      }
-     }
+      "Leg extension machine"
+     ]
     },
     {
-     "name": "Suitcase Hold (straps)",
-     "target_sets": 3,
-     "target_reps": "75",
-     "target_weight_kg": 30,
+     "name": "Cuff Rear-Delt Fly",
+     "target_sets": 2,
+     "target_reps": "15",
+     "target_weight_kg": null,
      "rest_sec": 60,
-     "notes": "3 sets for the obliques. 30 kg x 75 s per side was RPE 9 (11-27): hold 75 s. If the gym has no 30, hold 27.5 for 75 s (log the weight). Stand tall, do not lean away from the bell. This also loads the quadratus lumborum, the deep muscle on the back part of your side, on the side opposite the bell.",
-     "variants": [
-      "DB",
-      "Kettlebell"
-     ],
-     "unit": "s/side",
-     "variant_targets": {
-      "Kettlebell": {
-       "target_sets": 3,
-       "target_reps": "75",
-       "target_weight_kg": 24,
-       "notes": "24 kg x 60 s at RPE 6 on 10-30 -> 75 s."
-      }
-     }
+     "notes": "Ankle strap (cuff) from the cable station, wrapped round the FOREARM just below the elbow. Right hand stays open and loose, it carries nothing. Pull the pin and clip the strap with your left hand. Cable at shoulder height, cross-body, sweep the elbow back. Rear delts. Reps are per side."
     },
     {
-     "name": "Lateral Raise (drop set)",
+     "name": "Side Plank Hip Dip (forearm)",
+     "target_sets": 2,
+     "target_reps": "12",
+     "target_weight_kg": 0,
+     "rest_sec": 60,
+     "notes": "On the forearm with the hand open and flat, wrist straight, so nothing bends at the wrist. Any wrist pain on the right side: do that side as a 45 deg side bend instead. Reps are per side."
+    },
+    {
+     "name": "Cuff Triceps Pushdown (drop set)",
      "target_sets": 3,
      "target_reps": "to failure",
-     "target_weight_kg": 10,
+     "target_weight_kg": null,
      "rest_sec": 0,
-     "notes": "10 -> 5 -> 2.5. 7.5 gave 12/10/10 at RPE 10 (first drop hit 12), so the first load moves to 10.",
+     "notes": "Ankle strap (cuff) from the cable station, wrapped round the FOREARM halfway down the forearm, never over the wrist bone. Right hand stays open and loose, it carries nothing. Pull the pin and clip the strap with your left hand. High cable, elbow pinned to the side, push down to straight. Failure, big drop, again, again. Left first, right at the same weights; right wrist protests = left only."
+    }
+   ],
+   "date": "2026-12-02"
+  },
+  "D": {
+   "day_type": "D",
+   "session_notes": "Glutes + shoulders. WRIST VERSION (right wrist, until the doctor clears it). Pin-stack machines and cable cuffs only: no plates, no dumbbells, no bar, no gripping with the right hand, no weight on the right palm. Pull every pin with your LEFT hand. Pain rule: any wrist pain during a set = stop that exercise; for arm work, carry on with the left arm only (training it still slows strength loss in the right). Warm-up: no weight on the right hand. Lunge pulses with hands on the front knee, rock-back on forearms, deep squat holding on with the left hand, 90/90 push-up left hand only. Keep every set hard (RPE 8-9): effort keeps muscle, the lighter load does not cost it.",
+   "exercises": [
+    {
+     "name": "45 Back Extension (stop at neutral)",
+     "target_sets": 3,
+     "target_reps": "15",
+     "target_weight_kg": 0,
+     "rest_sec": 90,
+     "notes": "Bodyweight, arms crossed on the chest (no plate now). Toes out, upper back rounded, squeeze the glutes, STOP at neutral, never arch. Make it harder with a 2 s hold at the top and a 3 s lowering, not with weight."
+    },
+    {
+     "name": "Hip Abduction",
+     "target_sets": 3,
+     "target_reps": "15",
+     "target_weight_kg": null,
+     "rest_sec": 75,
+     "notes": "Machine where you spread the legs. Pick a weight for 15 at RPE 8-9. Lean the torso forward ~30 deg and hold 1 s wide: that shifts it from the side of the hip toward the glute itself.",
      "variants": [
-      "DB",
-      "Cable",
-      "Machine"
+      "Lean forward (glute bias)",
+      "Upright"
+     ]
+    },
+    {
+     "name": "Machine Lateral Raise",
+     "target_sets": 3,
+     "target_reps": "12",
+     "target_weight_kg": null,
+     "rest_sec": 60,
+     "notes": "Arm-pad machine, hands open. Pick a weight for 12 at RPE 8-9.",
+     "variants": [
+      "Arm-pad machine",
+      "Cable, cuff on forearm"
+     ]
+    },
+    {
+     "name": "Seated Leg Curl",
+     "target_sets": 3,
+     "target_reps": "12",
+     "target_weight_kg": 50,
+     "rest_sec": 90,
+     "notes": "50 x 12 x 3 at RPE 9 on 11-27, so hold 50. Left hand on the handle, right hand rests on the thigh pad.",
+     "variants": [
+      "Seated leg curl",
+      "Lying leg curl"
+     ]
+    },
+    {
+     "name": "Cuff Cable Curl",
+     "target_sets": 2,
+     "target_reps": "12",
+     "target_weight_kg": null,
+     "rest_sec": 60,
+     "notes": "Ankle strap (cuff) from the cable station, wrapped round the FOREARM halfway down the forearm, never over the wrist bone. Right hand stays open and loose, it carries nothing. Pull the pin and clip the strap with your left hand. Pick a weight for 12. Left first, right at the same weight. Reps are per side."
+    },
+    {
+     "name": "Pec Deck Fly (drop set)",
+     "target_sets": 3,
+     "target_reps": "to failure",
+     "target_weight_kg": 47,
+     "rest_sec": 0,
+     "notes": "47 -> 33 -> 26, your Oct drop set (10/8/8). Forearms on the pads, hands open.",
+     "variants": [
+      "Pec deck"
      ],
      "sets": [
       {
-       "weight_kg": 10
+       "weight_kg": 47
       },
       {
-       "weight_kg": 5
+       "weight_kg": 33
       },
       {
-       "weight_kg": 2.5
+       "weight_kg": 26
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-12-02"
   },
   "P": {
-   "date": "2026-11-26",
    "day_type": "P",
-   "session_notes": "Light day for florbal evenings, now machines only: pin in, no plates. Big lifts 2 x 10, small lifts 2 x 12, every set stops with 3-4 reps left (RPE 6-7). Heavier weight for fewer reps grows more muscle than light 20-rep sets when you stop short of failure, and it tires you less before florbal. No drop sets, no legs, no core. About 30 min with the warm-up. It does not move the A-B-C-D rotation. Progress: both sets hit the target at RPE 6 or less, next time one pin down the stack. RPE 8 or missed reps: one pin up. No weight shown = new machine: pick one where rep 10 leaves 3-4 in the tank, the app remembers it.",
+   "session_notes": "Light day, wrist version. Florbal is a stick sport: with a hurt wrist, skip it until the doctor has looked. If you go anyway, this is the gym half. 2 sets each at RPE 6-7. WRIST VERSION (right wrist, until the doctor clears it). Pin-stack machines and cable cuffs only: no plates, no dumbbells, no bar, no gripping with the right hand, no weight on the right palm. Pull every pin with your LEFT hand. Pain rule: any wrist pain during a set = stop that exercise; for arm work, carry on with the left arm only (training it still slows strength loss in the right). Warm-up: no weight on the right hand. Lunge pulses with hands on the front knee, rock-back on forearms, deep squat holding on with the left hand, 90/90 push-up left hand only. Keep every set hard (RPE 8-9): effort keeps muscle, the lighter load does not cost it.",
    "warmup": [
     {
      "name": "Lunge pulses + couch stretch",
      "dose": "5 pulses, then 20 s hold, per side",
-     "note": "Kept on every day: hip extension range protects the lower back, and you need it for florbal tonight. Tuck the pelvis BEFORE you lean."
-    },
-    {
-     "name": "Scap push-up",
-     "dose": "10",
-     "note": "Plank on hands, arms straight, let the chest sink between the shoulder blades, then push the floor away. Wakes up the shoulders before pressing."
+     "note": "Hands on the front knee, not the floor (wrist). Tuck the pelvis BEFORE you lean."
     },
     {
      "name": "Ramp set",
      "dose": "10 reps at half weight",
-     "note": "One easy set of 10 on the chest press and one on the pulldown, about half the working pin, before the first working set."
+     "note": "One easy set on the pec deck and one on the cuff pulldown before the first working set."
     }
    ],
    "exercises": [
     {
-     "name": "Chest Press - light",
+     "name": "Pec Deck Fly - light",
      "target_sets": 2,
-     "target_reps": "10",
+     "target_reps": "12",
+     "target_weight_kg": 33,
+     "rest_sec": 75,
+     "notes": "Forearms on pads, one step under your working 40."
+    },
+    {
+     "name": "Cuff Single-arm Pulldown - light",
+     "target_sets": 2,
+     "target_reps": "12",
      "target_weight_kg": null,
-     "rest_sec": 90,
-     "notes": "New machine, no log yet: pick a pin where rep 10 leaves 3-4 in the tank. Handles at mid-chest. Stop with 3-4 reps left (RPE 6-7). Never to failure.",
-     "variants": [
-      "Chest press machine",
-      "Plate loaded bench",
-      "DB flat press"
-     ],
-     "variant_targets": {
-      "Plate loaded bench": {
-       "target_sets": 2,
-       "target_reps": "10",
-       "target_weight_kg": 45,
-       "notes": "You did 36 x 20 at RPE 6 on 11-25, so about 45 x 10 lands at RPE 6-7. Stop with 3-4 reps left (RPE 6-7). Never to failure."
-      }
-     }
+     "rest_sec": 75,
+     "notes": "Ankle strap (cuff) from the cable station, wrapped round the FOREARM just below the elbow. Right hand stays open and loose, it carries nothing. Pull the pin and clip the strap with your left hand. Reps are per side."
     },
     {
-     "name": "Lat Pulldown - light",
-     "target_sets": 2,
-     "target_reps": "10",
-     "target_weight_kg": 45,
-     "rest_sec": 90,
-     "notes": "You pulled 38 x 20 at RPE 5 on 11-25, so 45 x 10 lands at about RPE 6-7. Elbows to the back pockets. Stop with 3-4 reps left (RPE 6-7). Never to failure.",
-     "variants": [
-      "Cable lat pulldown",
-      "Plate loaded pulldown"
-     ]
-    },
-    {
-     "name": "Seated Row - light",
-     "target_sets": 2,
-     "target_reps": "10",
-     "target_weight_kg": 15,
-     "rest_sec": 60,
-     "notes": "Single-arm cable row, your pick. Day B works at 15 x 12/side (RPE 9), so 15 x 10/side lands at about RPE 7. Pull the elbow to the hip, not the armpit: that is the lower lats. Stop with 3-4 reps left (RPE 6-7). Never to failure.",
-     "variants": [
-      "Single-arm cable row to hip",
-      "Seated cable row (both arms)",
-      "Chest-supported T-bar row",
-      "Machine seated row"
-     ],
-     "unit": "reps/side"
-    },
-    {
-     "name": "Lateral Raise - light",
+     "name": "Leg Extension - light",
      "target_sets": 2,
      "target_reps": "12",
      "target_weight_kg": null,
      "rest_sec": 60,
-     "notes": "New machine, no log yet: pick a pin where rep 12 leaves 3-4 in the tank. Lead with the elbows. Stop with 3-4 reps left (RPE 6-7). Never to failure.",
-     "variants": [
-      "Machine",
-      "Cable",
-      "DB"
-     ],
-     "variant_targets": {
-      "DB": {
-       "target_sets": 2,
-       "target_reps": "12",
-       "target_weight_kg": 5,
-       "notes": "You did 2.5 x 20 at RPE 7 on 11-25; 5 x 12 should land near RPE 7. Stop with 3-4 reps left (RPE 6-7). Never to failure."
-      }
-     }
+     "notes": "About 3 reps short of failure."
     },
     {
-     "name": "Biceps Curl - light",
+     "name": "Machine Lateral Raise - light",
      "target_sets": 2,
      "target_reps": "12",
-     "target_weight_kg": 25,
+     "target_weight_kg": null,
      "rest_sec": 60,
-     "notes": "You did 20 x 20 at RPE 4 on 11-25, so 25 x 12 lands at about RPE 6-7. Straight sets, no drops. Stop with 3-4 reps left (RPE 6-7). Never to failure.",
-     "variants": [
-      "Machine preacher",
-      "Cable curl",
-      "EZ bar curl"
-     ]
-    },
-    {
-     "name": "Triceps Pushdown - light",
-     "target_sets": 2,
-     "target_reps": "12",
-     "target_weight_kg": 15,
-     "rest_sec": 60,
-     "notes": "On 11-25 set 2 fell to 11 reps at 15 kg, so this stack is heavier than the June one. 15 x 12 for now; if both sets feel like RPE 5, go to 20 next time. Elbows pinned to your sides. Stop with 3-4 reps left (RPE 6-7). Never to failure.",
-     "variants": [
-      "Rope pushdown",
-      "Straight bar pushdown"
-     ]
+     "notes": "Arm-pad machine, hands open."
     }
-   ]
+   ],
+   "date": "2026-12-02"
   },
   "H": {
    "date": "2026-11-07",
@@ -758,5 +525,9 @@
    }
   ]
  },
- "warmup_quick_note": "~4 min evening version. Couch stretch every day, plus 2 drills for that day's lifts. Never a replacement for the full block when there is time."
+ "warmup_quick_note": "~4 min evening version. Couch stretch every day, plus 2 drills for that day's lifts. Never a replacement for the full block when there is time.",
+ "wrist_version": {
+  "since": "2026-12-02",
+  "restore_from": "plan.json git history, commit before 'Wrist version 2026-12-02' (local copy ~/Workspace/health/fitness/plan-pre-wrist-2026-12-02.json)"
+ }
 }
