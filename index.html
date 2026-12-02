@@ -897,7 +897,8 @@ function daysSince(iso) {
 function activatePlan(data) {
   purgeLegacyAutosave();
   planFile = normalizePlan(data);
-  const available = Object.keys(planFile.days);
+  ROTATION = Array.isArray(planFile.rotation) && planFile.rotation.length ? planFile.rotation : DEFAULT_ROTATION;
+  const available = visibleDays();
   const suggested = computeRecommendedDay(available.filter(d => ROTATION.includes(d)));
   if (suggested) planFile.recommended_day = suggested;
   const remembered = ls('current_day');
@@ -915,7 +916,7 @@ function activatePlan(data) {
 function renderDaySelector() {
   const wrap = document.getElementById('day-select-wrap');
   const sel  = document.getElementById('day-select');
-  const days = Object.keys(planFile.days);
+  const days = visibleDays();
 
   // Only worth showing when there is an actual choice to make.
   if (days.length < 2) { wrap.style.display = 'none'; return; }
@@ -976,11 +977,16 @@ const DAY_LABELS = { A: 'Overhead', B: 'Chest', C: 'Back + Hinge', D: 'Carry + C
 // Day H is the home/hotel stand-in for a missed gym session. It is selectable and
 // logged like any day, but it never takes part in the A -> B -> C suggestion:
 // a home session does not mean the gym day it replaced was trained.
-const ROTATION = ['A', 'B', 'C', 'D'];
+// plan.json may override the rotation (`rotation`) and hide days (`hidden_days`), e.g. the
+// wrist version (2026-12-02): W/X/Y/Z rotate, A-D and P stay frozen and out of sight.
+const DEFAULT_ROTATION = ['A', 'B', 'C', 'D'];
+let ROTATION = DEFAULT_ROTATION;
+function hiddenDays() { return Array.isArray(planFile?.hidden_days) ? planFile.hidden_days : []; }
+function visibleDays() { return Object.keys(planFile?.days || {}).filter(d => !hiddenDays().includes(d)); }
 // Day P (2026-11-25) is the light upper-body pump day for florbal evenings. Like H it
 // sits outside the rotation: it does not count as the full day it stands in for.
-function dayShort(d) { return d === 'H' ? 'Home' : d === 'P' ? 'Light' : `Day ${d}`; }
-function dayTitle(d) { return `${dayShort(d)} — ${DAY_LABELS[d] || ''}`.replace(/ — $/, ''); }
+function dayShort(d) { const own = planFile?.days?.[d]?.short; return own ? own : d === 'H' ? 'Home' : d === 'P' ? 'Light' : `Day ${d}`; }
+function dayTitle(d) { return `${dayShort(d)} — ${planFile?.days?.[d]?.label || DAY_LABELS[d] || ''}`.replace(/ — $/, ''); }
 
 function renderSession() {
   const dayKey = plan.day_type || currentDay;
@@ -1587,7 +1593,7 @@ function saveSettings() {
 // After saving, pre-select the day that has now been left the longest, so the
 // app opens on the right session without needing a new plan pushed.
 function advanceDay() {
-  const order = ROTATION.filter(d => planFile?.days?.[d]);
+  const order = ROTATION.filter(d => planFile?.days?.[d] && !hiddenDays().includes(d));
   if (order.length < 2) { recordSessionLocally(currentDay); return; }
   // Record the save locally: the suggestion must be right immediately, before
   // the next sessions listing comes back from GitHub.
