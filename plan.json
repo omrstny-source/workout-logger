@@ -3,34 +3,14 @@
   "recommended_day": "X",
   "warmup": [
     {
-      "name": "Elephant walk",
-      "dose": "15 per side, slow",
-      "note": "Hamstring nerve glide (movementbydavid step 1). Hinge forward, hands toward the floor, bend one knee, shift hips toward it so the other leg straightens. Tingling behind the straight knee is the point. Alternate."
-    },
-    {
-      "name": "Calf + soleus stretch",
-      "dose": "30 s + 30 s per side",
-      "note": "Ankle range for the deep squat. Calf: toes up on a plate, knee straight, lean in. Soleus: foot flat, push the knee past the toes as far as it goes. Knee past toes is good, not dangerous."
-    },
-    {
-      "name": "Supported deep squat hold",
-      "dose": "2 x 30 s",
-      "note": "Hold a rack upright, sink as deep as the knee allows, heels down. Push knees forward and hips out. Right knee sets the depth: pressure is fine, a pinch means come up a bit."
-    },
-    {
       "name": "Lunge pulses + couch stretch",
       "dose": "10 pulses, then 30 s hold, per side",
-      "note": "Half-kneeling, hands down, back toes anchored: lift the back knee off the floor, sink the hip, 10x. Then hold the couch stretch (or reach the arm up and over if couch is too much). Tuck the pelvis BEFORE you lean. You should feel it creep into the abs, never into the lower back."
+      "note": "Half-kneeling, hands down, back toes anchored: lift the back knee off the floor, sink the hip, 10x. Then hold the couch stretch (or reach the arm up and over if couch is too much). Tuck the pelvis BEFORE you lean. You should feel it creep into the abs, never into the lower back. Knee-safe for you (12-06): the right knee cannot bend deep here anyway."
     },
     {
       "name": "Active hamstring stretch",
       "dose": "30 s per side",
       "note": "Half-kneeling, front leg straight, heel down, hinge until you feel the stretch. Then PUSH the heel hard into the floor for the whole 30 s, so the hamstring works while it is long."
-    },
-    {
-      "name": "Kneeling rock-back",
-      "dose": "10 slow rocks",
-      "note": "Knee flexion. On all fours with a pad under the knees, rock the hips back toward the heels with hands taking weight. Stop at pressure, never pain. Right knee: if your surgeon said flexion is mechanically blocked, rock only to where it stops and do not push."
     },
     {
       "name": "90/90 push-up",
@@ -697,7 +677,7 @@
     },
     "W": {
       "day_type": "W",
-      "session_notes": "CHANGED 12-06: cuff pulldown -> Nautilus pullover, cuff curl -> close reverse-grip pulldown with straps, legs now single-leg (weaker side first). Chest + quads. Logged separately from your normal days: nothing here changes their weights or reps. WRIST VERSION (right wrist, until the doctor clears it). Pin-stack machines, plus PULLS with lifting straps as long as the right wrist stays dead straight (your 12-06 test). Cuffs are gone: they strained the wrist. Still no plates, dumbbells, bar, pushing through the right hand or weight on the right palm. Pull every pin with your LEFT hand. Pain rule: any wrist pain during a set = stop that exercise; for arm work, carry on with the left arm only (training it still slows strength loss in the right). Warm-up: no weight on the right hand. Lunge pulses with hands on the front knee, rock-back on forearms, deep squat holding on with the left hand, 90/90 push-up left hand only. Keep every set hard (RPE 8-9): effort keeps muscle, the lighter load does not cost it.",
+      "session_notes": "CHANGED 12-06: cuff pulldown -> Nautilus pullover, cuff curl -> close reverse-grip pulldown with straps, legs now single-leg (weaker side first). Chest + quads. Logged separately from your normal days: nothing here changes their weights or reps. WRIST VERSION (right wrist, until the doctor clears it). Pin-stack machines, plus PULLS with lifting straps as long as the right wrist stays dead straight (your 12-06 test). Cuffs are gone: they strained the wrist. Still no plates, dumbbells, bar, pushing through the right hand or weight on the right palm. Pull every pin with your LEFT hand. Pain rule: any wrist pain during a set = stop that exercise; for arm work, carry on with the left arm only (training it still slows strength loss in the right). Warm-up: no weight on the right hand. Lunge pulses with hands on the front knee, hamstring stretch, 90/90 push-up left hand only, pancake reaching with the forearms, clamshell. (Deep squat hold and rock-back are gone: they flared the knee.) Keep every set hard (RPE 8-9): effort keeps muscle, the lighter load does not cost it.",
       "exercises": [
         {
           "name": "Pec Deck Fly",
@@ -770,7 +750,7 @@
     },
     "X": {
       "day_type": "X",
-      "session_notes": "Glutes. Logged separately from your normal days: nothing here changes their weights or reps. WRIST VERSION (right wrist, until the doctor clears it). Pin-stack machines, plus PULLS with lifting straps as long as the right wrist stays dead straight (your 12-06 test). Cuffs are gone: they strained the wrist. Still no plates, dumbbells, bar, pushing through the right hand or weight on the right palm. Pull every pin with your LEFT hand. Pain rule: any wrist pain during a set = stop that exercise; for arm work, carry on with the left arm only (training it still slows strength loss in the right). Warm-up: no weight on the right hand. Lunge pulses with hands on the front knee, rock-back on forearms, deep squat holding on with the left hand, 90/90 push-up left hand only. Keep every set hard (RPE 8-9): effort keeps muscle, the lighter load does not cost it.",
+      "session_notes": "Glutes. Logged separately from your normal days: nothing here changes their weights or reps. WRIST VERSION (right wrist, until the doctor clears it). Pin-stack machines, plus PULLS with lifting straps as long as the right wrist stays dead straight (your 12-06 test). Cuffs are gone: they strained the wrist. Still no plates, dumbbells, bar, pushing through the right hand or weight on the right palm. Pull every pin with your LEFT hand. Pain rule: any wrist pain during a set = stop that exercise; for arm work, carry on with the left arm only (training it still slows strength loss in the right). Warm-up: no weight on the right hand. Lunge pulses with hands on the front knee, hamstring stretch, 90/90 push-up left hand only, pancake reaching with the forearms, clamshell. (Deep squat hold and rock-back are gone: they flared the knee.) Keep every set hard (RPE 8-9): effort keeps muscle, the lighter load does not cost it.",
       "exercises": [
         {
           "name": "Hip Abduction",
@@ -840,7 +820,7 @@
     },
     "Y": {
       "day_type": "Y",
-      "session_notes": "Back + hamstrings. Logged separately from your normal days: nothing here changes their weights or reps. WRIST VERSION (right wrist, until the doctor clears it). Pin-stack machines, plus PULLS with lifting straps as long as the right wrist stays dead straight (your 12-06 test). Cuffs are gone: they strained the wrist. Still no plates, dumbbells, bar, pushing through the right hand or weight on the right palm. Pull every pin with your LEFT hand. Pain rule: any wrist pain during a set = stop that exercise; for arm work, carry on with the left arm only (training it still slows strength loss in the right). Warm-up: no weight on the right hand. Lunge pulses with hands on the front knee, rock-back on forearms, deep squat holding on with the left hand, 90/90 push-up left hand only. Keep every set hard (RPE 8-9): effort keeps muscle, the lighter load does not cost it.",
+      "session_notes": "Back + hamstrings. Logged separately from your normal days: nothing here changes their weights or reps. WRIST VERSION (right wrist, until the doctor clears it). Pin-stack machines, plus PULLS with lifting straps as long as the right wrist stays dead straight (your 12-06 test). Cuffs are gone: they strained the wrist. Still no plates, dumbbells, bar, pushing through the right hand or weight on the right palm. Pull every pin with your LEFT hand. Pain rule: any wrist pain during a set = stop that exercise; for arm work, carry on with the left arm only (training it still slows strength loss in the right). Warm-up: no weight on the right hand. Lunge pulses with hands on the front knee, hamstring stretch, 90/90 push-up left hand only, pancake reaching with the forearms, clamshell. (Deep squat hold and rock-back are gone: they flared the knee.) Keep every set hard (RPE 8-9): effort keeps muscle, the lighter load does not cost it.",
       "exercises": [
         {
           "name": "Nautilus Pullover",
@@ -915,7 +895,7 @@
     },
     "Z": {
       "day_type": "Z",
-      "session_notes": "Glutes + shoulders. Logged separately from your normal days: nothing here changes their weights or reps. WRIST VERSION (right wrist, until the doctor clears it). Pin-stack machines, plus PULLS with lifting straps as long as the right wrist stays dead straight (your 12-06 test). Cuffs are gone: they strained the wrist. Still no plates, dumbbells, bar, pushing through the right hand or weight on the right palm. Pull every pin with your LEFT hand. Pain rule: any wrist pain during a set = stop that exercise; for arm work, carry on with the left arm only (training it still slows strength loss in the right). Warm-up: no weight on the right hand. Lunge pulses with hands on the front knee, rock-back on forearms, deep squat holding on with the left hand, 90/90 push-up left hand only. Keep every set hard (RPE 8-9): effort keeps muscle, the lighter load does not cost it.",
+      "session_notes": "Glutes + shoulders. Logged separately from your normal days: nothing here changes their weights or reps. WRIST VERSION (right wrist, until the doctor clears it). Pin-stack machines, plus PULLS with lifting straps as long as the right wrist stays dead straight (your 12-06 test). Cuffs are gone: they strained the wrist. Still no plates, dumbbells, bar, pushing through the right hand or weight on the right palm. Pull every pin with your LEFT hand. Pain rule: any wrist pain during a set = stop that exercise; for arm work, carry on with the left arm only (training it still slows strength loss in the right). Warm-up: no weight on the right hand. Lunge pulses with hands on the front knee, hamstring stretch, 90/90 push-up left hand only, pancake reaching with the forearms, clamshell. (Deep squat hold and rock-back are gone: they flared the knee.) Keep every set hard (RPE 8-9): effort keeps muscle, the lighter load does not cost it.",
       "exercises": [
         {
           "name": "45 Back Extension (stop at neutral)",
@@ -1019,11 +999,6 @@
     ],
     "B": [
       {
-        "name": "Supported deep squat hold",
-        "dose": "1 x 40 s",
-        "note": "Hold the rack, sink as deep as the right knee allows, heels down. Pressure is fine, a pinch means come up."
-      },
-      {
         "name": "Lunge pulses + couch stretch",
         "dose": "5 pulses, then 20 s hold, per side",
         "note": "The one drill every quick warm-up keeps: hip extension range is what stops the lower back from doing the work. Tuck the pelvis BEFORE you lean; feel it in the abs, never the lower back."
@@ -1032,14 +1007,14 @@
         "name": "Clamshell",
         "dose": "12 per side",
         "note": "Wakes the glute up before the hip thrust / hinge."
+      },
+      {
+        "name": "90/90 push-up",
+        "dose": "5 per side",
+        "note": "Torso down over the front leg and back up. Glute does the lifting, hands only assist."
       }
     ],
     "C": [
-      {
-        "name": "Elephant walk",
-        "dose": "10 per side",
-        "note": "Hamstring nerve glide before the hinge. Bend one knee, shift the hips toward it, the other leg straightens."
-      },
       {
         "name": "Lunge pulses + couch stretch",
         "dose": "5 pulses, then 20 s hold, per side",
@@ -1049,14 +1024,14 @@
         "name": "Active hamstring stretch",
         "dose": "20 s per side",
         "note": "Front leg straight, hinge to the stretch, then push the heel hard into the floor the whole time."
+      },
+      {
+        "name": "Elevated pancake",
+        "dose": "2 x 30 s",
+        "note": "Replaces the straddle hold. Sit on a plate or step, legs wide, toes up, flat back, reach forward toward something at the same height. Track it: fingers, then elbows on the bench, then lower the seat."
       }
     ],
     "D": [
-      {
-        "name": "Elephant walk",
-        "dose": "10 per side",
-        "note": "Hamstring nerve glide before the hinge. Bend one knee, shift the hips toward it, the other leg straightens."
-      },
       {
         "name": "Lunge pulses + couch stretch",
         "dose": "5 pulses, then 20 s hold, per side",
@@ -1066,6 +1041,11 @@
         "name": "Clamshell",
         "dose": "12 per side",
         "note": "Wakes the glute up before the hip thrust / hinge."
+      },
+      {
+        "name": "Active hamstring stretch",
+        "dose": "20 s per side",
+        "note": "Front leg straight, hinge to the stretch, then push the heel hard into the floor the whole time."
       }
     ]
   },
