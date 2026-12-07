@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-07",
-  "recommended_day": "X",
+  "recommended_day": "Y",
   "warmup": [
     {
       "name": "Couch stretch",
@@ -745,15 +745,15 @@
     },
     "X": {
       "day_type": "X",
-      "session_notes": "Glutes. Logged separately from your normal days: nothing here changes their weights or reps. WRIST VERSION (right wrist, until the doctor clears it). Pin-stack machines, plus PULLS with lifting straps as long as the right wrist stays dead straight (your 12-06 test). Cuffs are gone: they strained the wrist. Still no plates, dumbbells, bar, pushing through the right hand or weight on the right palm. Pull every pin with your LEFT hand. Pain rule: any wrist pain during a set = stop that exercise; for arm work, carry on with the left arm only (training it still slows strength loss in the right). Warm-up: no weight on the right hand. Couch stretch with hands on the front knee, hamstring stretch, 90/90 push-up left hand only, pancake reaching with the forearms. About 5 min. Keep every set hard (RPE 8-9): effort keeps muscle, the lighter load does not cost it.",
+      "session_notes": "Abduction 35 -> 40, Pec deck 40 -> 47, strap row set at 20, lateral raise starts 15, kickback not logged yet. Glutes. Logged separately from your normal days: nothing here changes their weights or reps. WRIST VERSION (right wrist, until the doctor clears it). Pin-stack machines, plus PULLS with lifting straps as long as the right wrist stays dead straight (your 12-06 test). Cuffs are gone: they strained the wrist. Still no plates, dumbbells, bar, pushing through the right hand or weight on the right palm. Pull every pin with your LEFT hand. Pain rule: any wrist pain during a set = stop that exercise; for arm work, carry on with the left arm only (training it still slows strength loss in the right). Warm-up: no weight on the right hand. Couch stretch with hands on the front knee, hamstring stretch, 90/90 push-up left hand only, pancake reaching with the forearms. About 5 min. Keep every set hard (RPE 8-9): effort keeps muscle, the lighter load does not cost it.",
       "exercises": [
         {
           "name": "Hip Abduction",
           "target_sets": 3,
           "target_reps": "15",
-          "target_weight_kg": null,
+          "target_weight_kg": 40,
           "rest_sec": 75,
-          "notes": "Machine where you spread the legs. Pick a weight for 15 at RPE 8-9. Lean the torso forward ~30 deg and hold 1 s wide: that shifts it from the side of the hip toward the glute itself.",
+          "notes": "Machine where you spread the legs. 40 next (35 x 15 x 3 at RPE 7 on 12-07), aim for 15 at RPE 8-9. Lean the torso forward ~30 deg and hold 1 s wide: that shifts it from the side of the hip toward the glute itself.",
           "variants": [
             "Lean forward (glute bias)",
             "Upright"
@@ -771,9 +771,9 @@
           "name": "Pec Deck Fly",
           "target_sets": 2,
           "target_reps": "12",
-          "target_weight_kg": 40,
+          "target_weight_kg": 47,
           "rest_sec": 75,
-          "notes": "Forearms on the pads, hands open. 12/12/10 at RPE 10 on 12-06, so hold 40 until all sets hit 12. Stack: 40 -> 47.",
+          "notes": "Forearms on the pads, hands open. 12/12 at 40, RPE 7 on 12-07, so up to 47. Stack: 40 -> 47.",
           "variants": [
             "Pec deck"
           ]
@@ -782,9 +782,9 @@
           "name": "Single-arm Cable Row to Hip (straps)",
           "target_sets": 2,
           "target_reps": "12",
-          "target_weight_kg": null,
+          "target_weight_kg": 20,
           "rest_sec": 75,
-          "notes": "Your normal B row (15 x 10/side), now with a strap. Lifting straps round both wrists, wrist DEAD STRAIGHT the whole rep (no bending back or curling in). Right hand just closes over the strap, the strap carries the load. Any wrist pain = stop the exercise. Elbow back to the hip, lower lats. Start at ~10 to test the wrist, build to 12 at RPE 8-9. Reps are per side.",
+          "notes": "Your normal B row (15 x 10/side), now with a strap. Lifting straps round both wrists, wrist DEAD STRAIGHT the whole rep (no bending back or curling in). Right hand just closes over the strap, the strap carries the load. Any wrist pain = stop the exercise. Elbow back to the hip, lower lats. 20 x 12 at RPE 8 on 12-07 (wrist held): hold 20, build to RPE 8-9. Reps are per side.",
           "variants": [
             "Single-arm cable row, strap"
           ]
@@ -801,9 +801,9 @@
           "name": "Machine Lateral Raise (drop set)",
           "target_sets": 3,
           "target_reps": "to failure",
-          "target_weight_kg": null,
+          "target_weight_kg": 15,
           "rest_sec": 0,
-          "notes": "Arm-pad machine: pads on the outside of the upper arms, hands open or off the handles. Failure, one big drop, again, again. No such machine there: skip it (the cable/cuff version is gone).",
+          "notes": "Arm-pad machine: pads on the outside of the upper arms, hands open or off the handles. Start 15 (12 reps on 12-07), failure, then drop 25-30% (15 -> 10), again, again. No such machine there: skip it (the cable/cuff version is gone).",
           "variants": [
             "Arm-pad machine"
           ]
