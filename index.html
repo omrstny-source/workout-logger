@@ -532,6 +532,55 @@
     .wk-labels { display: grid; grid-template-columns: repeat(8, 1fr); gap: 6px; margin-top: 4px; }
     .wk-labels span { font-size: 10px; color: #6b7280; text-align: center; }
     .wk-labels span.cur { color: #f9fafb; font-weight: 700; }
+
+    /* ── Progress: lift history, records, PRs (2026-12-07) ─── */
+    /* One series per chart, so no legend box beyond the PR key: indigo-400 line
+       and dots, amber-400 for sessions that set a record. Every PR also carries
+       the trophy and a label, so it never relies on colour alone. */
+    .dim { color: #6b7280; }
+    .prog-strip {
+      margin: 8px 12px 14px; padding: 12px 14px;
+      background: #1f2937; border: 1px solid #374151; border-radius: 12px;
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 13px; color: #9ca3af; cursor: pointer;
+    }
+    .prog-strip b { color: #fcd34d; font-size: 15px; }
+    .prog-strip .go { color: #a5b4fc; font-weight: 700; white-space: nowrap; }
+    .pr-badge {
+      display: inline-block; margin-left: 8px; padding: 2px 8px; border-radius: 999px;
+      background: rgba(251,191,36,0.14); border: 1px solid rgba(251,191,36,0.5);
+      color: #fcd34d; font-size: 10px; letter-spacing: 0.04em; vertical-align: 1px;
+    }
+    .lift-row { display: flex; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid #2d3748; cursor: pointer; }
+    .lift-row:last-child { border-bottom: none; }
+    .lift-row .info { flex: 1; min-width: 0; }
+    .lift-row .nm { font-size: 15px; font-weight: 700; color: #f9fafb; }
+    .lift-row .mt { font-size: 12px; color: #9ca3af; margin-top: 3px; }
+    .lift-row svg { flex: none; }
+    .pr-count { color: #fcd34d; font-weight: 700; }
+    .pr-item { display: flex; gap: 10px; padding: 10px 0; border-bottom: 1px solid #2d3748; cursor: pointer; font-size: 13px; color: #d1d5db; line-height: 1.5; text-align: left; }
+    .pr-item:last-child { border-bottom: none; }
+    .pr-item .when { color: #6b7280; width: 46px; flex: none; font-size: 12px; padding-top: 1px; }
+    .pr-item .what b { color: #f9fafb; }
+    .tag { color: #fcd34d; font-weight: 700; }
+    .metric-row { margin-bottom: 10px; }
+    .chart-wrap svg { width: 100%; height: auto; display: block; }
+    .chart-readout { min-height: 40px; margin-top: 6px; font-size: 13px; color: #d1d5db; line-height: 1.5; }
+    .hist.rec td { vertical-align: top; }
+    .hist.rec td .dim { font-size: 11px; color: #6b7280; }
+    .sess-item { padding: 10px 0; border-bottom: 1px solid #2d3748; }
+    .sess-item:last-child { border-bottom: none; }
+    .sess-item .d { font-size: 12px; color: #9ca3af; font-weight: 700; }
+    .sess-item .sets { font-size: 14px; color: #e5e7eb; margin-top: 4px; line-height: 1.6; }
+    .sess-item .sets .pr { color: #fcd34d; font-weight: 700; }
+    .sess-item .sess-prs { font-size: 12px; color: #fcd34d; margin-top: 2px; }
+    .cal-cell { position: relative; }
+    .cal-cell .pr-dot {
+      position: absolute; top: 3px; right: 3px; width: 7px; height: 7px; border-radius: 50%;
+      background: #fbbf24; box-shadow: 0 0 0 1.5px #111827;
+    }
+    .success-prs { margin: -8px 0 24px; }
+    .hist-link { display: block; margin: 0 12px 12px; text-align: center; }
   </style>
 </head>
 <body>
@@ -584,6 +633,7 @@
 
   <div class="back-banner" id="back-banner" onclick="showScreen('back')"></div>
   <div class="train-strip" id="train-strip" onclick="showScreen('history')"></div>
+  <div class="prog-strip" id="prog-strip" onclick="showScreen('progress')"></div>
 
   <div class="day-select-wrap" id="day-select-wrap" style="display:none">
     <label for="day-select">Training day</label>
@@ -612,9 +662,10 @@
 <!-- ── SUCCESS SCREEN ──────────────────────────────────────── -->
 <div id="screen-success" class="screen">
   <div class="success-body">
-    <div class="success-icon">&#x2705;</div>
-    <h2>Session saved!</h2>
+    <div class="success-icon" id="success-icon">&#x2705;</div>
+    <h2 id="success-title">Session saved!</h2>
     <p>Your workout has been committed to GitHub.<br>Claude will pick it up automatically next time you open /trainer.</p>
+    <div id="success-prs"></div>
     <button class="btn btn-primary" onclick="resetApp()">Done</button>
   </div>
 </div>
@@ -723,7 +774,7 @@
       <button class="cal-btn" id="cal-next" onclick="shiftCalMonth(1)" aria-label="Next month">&rsaquo;</button>
     </div>
     <div class="cal-grid" id="cal-grid"></div>
-    <div class="legend"><span><i style="background:#6366f1"></i>Gym</span><span><i style="background:#0fa89a"></i>Home</span></div>
+    <div class="legend"><span><i style="background:#6366f1"></i>Gym</span><span><i style="background:#0fa89a"></i>Home</span><span><i style="background:#fbbf24;border-radius:50%"></i>PR</span></div>
     <div class="cal-detail" id="cal-detail"></div>
   </div>
 
@@ -734,7 +785,33 @@
     <div class="wk-labels" id="wk-labels"></div>
     <div class="cal-detail" id="wk-detail"></div>
   </div>
+  <button class="btn btn-primary hist-link" onclick="showScreen('progress')">Lifts &amp; PRs &rsaquo;</button>
   <div class="page-bottom-spacer"></div>
+</div>
+
+<!-- ── PROGRESS SCREEN ────────────────────────────────────── -->
+<div id="screen-progress" class="screen">
+  <div class="header">
+    <div class="header-text">
+      <h1>Progress</h1>
+      <div class="sub">Lifts, records and PRs</div>
+    </div>
+    <button class="settings-btn" onclick="showScreen('session')" title="Close">&#x2715;</button>
+  </div>
+  <div id="progress-body"></div>
+  <div class="page-bottom-spacer"></div>
+</div>
+
+<!-- ── LIFT DETAIL SCREEN ─────────────────────────────────── -->
+<div id="screen-lift" class="screen">
+  <div class="header">
+    <div class="header-text">
+      <h1 id="lift-title"></h1>
+      <div class="sub" id="lift-sub"></div>
+    </div>
+    <button class="settings-btn" onclick="showScreen('progress')" title="Back">&#x2715;</button>
+  </div>
+  <div id="lift-body"></div>
 </div>
 
 <!-- ── MODAL ────────────────────────────────────────────────────────────── -->
@@ -847,15 +924,18 @@ async function fetchDayHistory(repo, token) {
     const files = await res.json();
     const hist = {};
     const log  = [];
+    const logged = [];
     (Array.isArray(files) ? files : []).forEach(f => {
       // sessions/YYYY-MM-DD-<DAY>.json. `_planned` files are not training done.
       const m = /^(\d{4}-\d{2}-\d{2})-([A-Z])\.json$/.exec(f.name || '');
       if (!m) return;
       const [, date, day] = m;
       log.push({ date, day });
+      logged.push({ name: f.name, sha: f.sha });
       if (!hist[day] || date > hist[day]) hist[day] = date;
     });
     lsSet('cached_day_history', JSON.stringify(hist));
+    liftFiles = logged;
     sessionLog = log;
     lsSet('cached_session_log', JSON.stringify(log));
     return hist;
@@ -911,6 +991,7 @@ function activatePlan(data) {
   renderDaySelector();
   applyDay();
   showScreen('session');
+  loadLiftHistory();
 }
 
 function renderDaySelector() {
@@ -1097,7 +1178,7 @@ function renderSession() {
               value="${saved.weight}"
               placeholder="${noLoad ? 'kg' : (setTgtWeight || 'BW')}"
               class="${isDone ? 'done' : ''}"
-              onchange="persist('${storeKey}_weight', this.value)">
+              onchange="onWeightChange('${storeKey}', this.value)">
           </div>
         </div>
         ${rpeRow}
@@ -1121,6 +1202,7 @@ function renderSession() {
   const notesEl = document.getElementById('session-notes');
   notesEl.value = ls(`session_notes_${currentDay}`);
   notesEl.oninput = e => lsSet(`session_notes_${currentDay}`, e.target.value);
+  refreshPrBadges();
 }
 
 // ─── Session briefing (plan.session_notes) ────────────────────────────────────
@@ -1298,6 +1380,7 @@ function onRepsChange(storeKey, ei, si, value) {
   persist(storeKey + '_reps', value);
   if (value !== '') {
     markSetDone(ei, si);
+    refreshPrBadges();
     if (!sessionStartTime) {
       sessionStartTime = Date.now();
       lsSet(`session_start_time_${currentDay}`, sessionStartTime);
@@ -1556,6 +1639,10 @@ async function doSave() {
       const e = await res.json();
       throw new Error(e.message || `GitHub API error ${res.status}`);
     }
+    let savedSha = '';
+    try { savedSha = ((await res.json()).content || {}).sha || ''; } catch (e) {}
+    try { renderSuccessPrs(absorbSavedSession(session, filepath.split('/')[1], savedSha)); }
+    catch (e) { renderSuccessPrs([]); }   // PR summary is a bonus: never block the save
 
     clearAutosave();
     advanceDay();
@@ -1578,8 +1665,10 @@ const _showScreen = showScreen;
 window.showScreen = function(name) {
   if (name === 'settings') showScreen_settings_prep();
   if (name === 'back')     renderBack();
-  if (name === 'session')  { renderBackBanner(); renderTrainStrip(); }
+  if (name === 'session')  { renderBackBanner(); renderTrainStrip(); renderProgStrip(); }
   if (name === 'history')  renderHistory();
+  if (name === 'progress') renderProgress();
+  if (name === 'lift')     renderLift();
   _showScreen(name);
   window.scrollTo({ top: 0 });
 };
@@ -2065,7 +2154,7 @@ function shiftCalMonth(n) {
 }
 
 function renderCalendar() {
-  const today = todayISO(), by = sessionsByDate();
+  const today = todayISO(), by = sessionsByDate(), prs = prDates();
   const [first, last] = monthBounds(calMonth);
   const c = countRange(first, last);
   document.getElementById('cal-title').innerHTML =
@@ -2078,8 +2167,10 @@ function renderCalendar() {
   for (let iso = first; iso <= last; iso = addDays(iso, 1)) {
     const days = by[iso] || [];
     const cls = ['cal-cell', days.length ? kindOf(days) : '', iso === today ? 'today' : ''].join(' ');
-    const tip = days.length ? escapeHtml(describeDay(iso, days)) : '';
+    const nPr = prs[iso] || 0;
+    const tip = days.length ? escapeHtml(describeDay(iso, days) + (nPr ? ` · ${nPr} PR${nPr === 1 ? '' : 's'}` : '')) : '';
     html += `<div class="${cls}"${days.length ? ` title="${tip}" onclick="showCalDetail('cal-detail', this.title)"` : ''}>`
+          + `${nPr ? '<span class="pr-dot"></span>' : ''}`
           + `${dateOf(iso).getDate()}${days.length ? `<span class="l">${days.join('')}</span>` : ''}</div>`;
   }
   document.getElementById('cal-grid').innerHTML = html;
@@ -2109,6 +2200,583 @@ function renderWeekBars() {
     return `<span class="${i === 7 ? 'cur' : ''}">${i === 7 ? 'now' : `${d.getDate()}/${d.getMonth() + 1}`}</span>`;
   }).join('');
 }
+
+// ─── Lift progress, records and PRs (2026-12-07) ─────────────────────────────
+// Every logged session file is read once, cached by its git sha in localStorage,
+// and replayed in date order. The replay gives each lift its history (charts,
+// records) and marks a set as a PR only against what came BEFORE it, so a lift's
+// first session never counts. The same state judges the session being logged.
+let liftFiles    = null;   // [{ name, sha }] from the sessions/ listing
+let liftSessions = null;   // compact sessions, oldest first
+let liftIndex    = null;   // { key: { key, kind, points: [...] } }
+let liftState    = null;   // per-lift bests after the last logged session
+let liftEvents   = [];     // [{ date, key, kind, prs }] sessions that set records
+let liftLoading  = null;
+let progressFilter = '';
+let currentLift  = null;
+let liftMetric   = null;
+let liftPick     = null;
+
+const LIFT_CACHE_KEY = 'lift_cache_v1';
+
+// Same lift, different spelling across plans. Keys are names after cleanup
+// (top-set/back-off part, "(drop set)", "(superset X)" and degree signs removed,
+// "Dumbbell" shortened to "DB").
+const LIFT_ALIASES = {
+  'Tricep Pushdown': 'Triceps Pushdown',
+};
+// A variant that is really a different movement gets its own history.
+// Keyed "<cleaned name>|<variant>". Variants not listed stay on the base lift.
+const VARIANT_LIFTS = {
+  'Face Pull|Reverse pec deck': 'Reverse Pec Deck',
+  'Reverse Pec Deck|Cable face pull, straps': 'Face Pull',
+  'Pull|Chin-up': 'Chin-up',
+  'Pull|Single-arm door-frame row': 'Door-frame Row',
+  'Cable Pull-Through|DB Romanian deadlift': 'DB Romanian Deadlift',
+  'Lying Leg Curl|Seated leg curl': 'Seated Leg Curl',
+  'Single-leg Seated Leg Curl|Lying leg curl': 'Single-leg Lying Leg Curl',
+  'Squat Machine|Hack squat': 'Hack Squat',
+  'Squat Machine|Reverse hack squat': 'Reverse Hack Squat',
+  'Seated Row|Single-arm cable row to hip': 'Single-arm Cable Row to Hip (straps)',
+  'Seated Row|Machine seated row': 'Machine Seated Row',
+  'Chest Press|Plate loaded bench': 'Plate Loaded Bench Press',
+  'Biceps Curl|Machine preacher': 'Machine Preacher Curl',
+};
+
+function cleanLiftName(name) {
+  return String(name).split(' - ')[0]
+    .replace(/Â/g, '').replace(/°/g, '')
+    .replace(/\((drop set|superset [a-z])\)/ig, '')
+    .replace(/\bDumbbell\b/g, 'DB')
+    .replace(/\s+/g, ' ').trim();
+}
+function liftKey(name, variant) {
+  if (variant && /^skip\b/i.test(variant)) return null;
+  const b = cleanLiftName(name);
+  const v = variant ? VARIANT_LIFTS[`${b}|${variant}`] : null;
+  return v || LIFT_ALIASES[b] || b;
+}
+// weight = load in kg; bw = bodyweight move, the weight field is ADDED load;
+// time = holds and carries, the reps field holds seconds.
+function liftKind(key) {
+  if (/hold|carry|plank/i.test(key)) return 'time';
+  if (/pull-?up|chin-?up|\bdip\b|push-?up|pike|hanging|ab wheel|sit-?up|back extension|bodyweight|door-frame|^pull$/i.test(key)) return 'bw';
+  return 'weight';
+}
+
+// Epley. Above 15 reps the estimate is noise, so those sets do not get one.
+function e1rm(w, r) { return w > 0 && r > 0 && r <= 15 ? w * (1 + r / 30) : 0; }
+
+function newLiftState() { return { maxW: -1, maxE: 0, maxR: 0, repsAt: {}, maxVol: 0, n: 0 }; }
+function cloneLiftState(st) {
+  return st ? Object.assign({}, st, { repsAt: Object.assign({}, st.repsAt) }) : newLiftState();
+}
+function absorbSet(st, w, r) {
+  st.maxW = Math.max(st.maxW, w);
+  st.maxE = Math.max(st.maxE, e1rm(w, r));
+  st.maxR = Math.max(st.maxR, r);
+  st.repsAt[w] = Math.max(st.repsAt[w] || 0, r);
+}
+// One label per set, strongest first. Rep PRs only count at a weight used before
+// and at 60%+ of the best load, so light days and the tail of a drop set
+// (2.5 kg x 20) cannot hand out trophies.
+function judgeSet(st, kind, w, r) {
+  if (!st || st.n === 0 || !(r > 0)) return null;
+  if (w > 0 && w > st.maxW) return { type: 'weight', label: kind === 'bw' ? 'Most added weight' : 'Heaviest' };
+  if (kind === 'weight' && e1rm(w, r) > st.maxE + 0.05) return { type: 'e1rm', label: 'Best est. 1RM' };
+  if (kind === 'bw' && r > st.maxR) return { type: 'reps', label: 'Most reps' };
+  const prev = st.repsAt[w];
+  if (prev != null && r > prev && (kind === 'bw' || w >= 0.6 * st.maxW)) return { type: 'reps', label: kind === 'time' ? 'Longest hold' : 'Rep PR' };
+  return null;
+}
+const PR_RANK = { weight: 0, e1rm: 1, reps: 2, volume: 3 };
+function sortPrs(prs) { return prs.slice().sort((a, b) => PR_RANK[a.type] - PR_RANK[b.type]); }
+
+function compactSession(d, name) {
+  const m = /^(\d{4}-\d{2}-\d{2})-([A-Z])\.json$/.exec(name || '') || [];
+  return {
+    file: name, date: d.date || m[1], day: d.day_type || m[2],
+    ex: (d.exercises || []).map(e => ({
+      n: e.name, v: e.variant || null, rpe: e.rpe_last_set || null,
+      s: (e.sets || []).filter(s => s && Number(s.reps) > 0)
+                       .map(s => [Number(s.reps), Number(s.weight_kg) || 0])
+    })).filter(e => e.s.length)
+  };
+}
+
+// Scores one session against `state` and moves `state` past it.
+// Light-day work (Day P, "- light" entries) is submaximal on purpose: it stays out
+// of charts and records so a 36 kg x 20 pump set never becomes "best set".
+function isLightEntry(s, e) { return s.day === 'P' || /\s-\s*light\b/i.test(e.n); }
+
+function scoreSession(s, state) {
+  const lifts = {}, order = [];
+  s.ex.forEach(e => {
+    if (isLightEntry(s, e)) return;
+    const key = liftKey(e.n, e.v);
+    if (!key) return;
+    if (!lifts[key]) { lifts[key] = { key, kind: liftKind(key), sets: [], rpe: null, prs: [], vol: 0 }; order.push(key); }
+    e.s.forEach(([r, w]) => lifts[key].sets.push({ r, w }));
+    if (e.rpe) lifts[key].rpe = e.rpe;
+  });
+  return order.map(key => {
+    const L = lifts[key];
+    const st = state[key] || (state[key] = newLiftState());
+    L.sets.forEach(set => {
+      if (L.kind === 'weight' && !(set.w > 0)) return;   // no load typed: nothing to compare
+      const pr = judgeSet(st, L.kind, set.w, set.r);
+      if (pr) { set.pr = pr; L.prs.push(Object.assign({ w: set.w, r: set.r }, pr)); }
+      absorbSet(st, set.w, set.r);
+      L.vol += set.w * set.r;
+    });
+    if (L.kind === 'weight' && L.vol > 0) {
+      if (st.n > 0 && L.vol > st.maxVol + 0.01) L.prs.push({ type: 'volume', label: 'Best session volume', vol: L.vol });
+      st.maxVol = Math.max(st.maxVol, L.vol);
+    }
+    st.n++;
+    return L;
+  });
+}
+
+function buildLiftIndex(sessions) {
+  const state = {}, index = {}, events = [];
+  sessions.forEach(s => {
+    scoreSession(s, state).forEach(L => {
+      const ws = L.sets.filter(x => L.kind !== 'weight' || x.w > 0);
+      if (!ws.length) return;
+      const it = index[L.key] || (index[L.key] = { key: L.key, kind: L.kind, points: [] });
+      it.points.push({
+        date: s.date, day: s.day, sets: L.sets, rpe: L.rpe, prs: L.prs, vol: L.vol,
+        e1rm: Math.max(...ws.map(x => e1rm(x.w, x.r))),
+        top:  Math.max(...ws.map(x => x.w)),
+        maxR: Math.max(...ws.map(x => x.r)),
+      });
+      if (L.prs.length) events.push({ date: s.date, key: L.key, kind: L.kind, prs: L.prs });
+    });
+  });
+  return { state, index, events };
+}
+
+function readLiftCache() {
+  try { return JSON.parse(ls(LIFT_CACHE_KEY) || '{}') || {}; } catch (e) { return {}; }
+}
+function writeLiftCache(cache) {
+  try { lsSet(LIFT_CACHE_KEY, JSON.stringify(cache)); } catch (e) { /* storage full: rebuilt next load */ }
+}
+
+function loadLiftHistory() {
+  if (liftLoading) return liftLoading;
+  liftLoading = (async () => {
+    const cache = readLiftCache();
+    const files = liftFiles || Object.keys(cache).map(name => ({ name, sha: cache[name].sha }));
+    const repo = ls('gh_repo'), token = ls('gh_token');
+    const todo = files.filter(f => !cache[f.name] || (f.sha && cache[f.name].sha !== f.sha));
+    let next = 0;
+    async function worker() {
+      while (next < todo.length) {
+        const f = todo[next++];
+        try {
+          let data;
+          if (repo && token) {
+            const res = await ghFetch('GET', repo, token, `contents/sessions/${f.name}`);
+            if (!res.ok) continue;
+            data = JSON.parse(fromBase64((await res.json()).content));
+          } else {
+            const res = await fetch(`sessions/${f.name}`);
+            if (!res.ok) continue;
+            data = await res.json();
+          }
+          cache[f.name] = { sha: f.sha || '', s: compactSession(data, f.name) };
+        } catch (e) { /* one bad file must not block the rest */ }
+      }
+    }
+    await Promise.all(Array.from({ length: Math.min(6, todo.length) }, worker));
+    if (liftFiles) Object.keys(cache).forEach(k => { if (!liftFiles.some(f => f.name === k)) delete cache[k]; });
+    writeLiftCache(cache);
+    applyLiftCache(cache);
+    liftLoading = null;
+    onLiftHistoryReady();
+    return liftSessions;
+  })();
+  return liftLoading;
+}
+
+function applyLiftCache(cache) {
+  liftSessions = Object.values(cache).map(c => c.s).filter(s => s && s.date)
+    .sort((a, b) => (a.date + a.file).localeCompare(b.date + b.file));
+  const built = buildLiftIndex(liftSessions);
+  liftIndex = built.index; liftState = built.state; liftEvents = built.events;
+}
+
+function onLiftHistoryReady() {
+  renderProgStrip();
+  refreshPrBadges();
+  const active = document.querySelector('.screen.active');
+  const id = active && active.id;
+  if (id === 'screen-progress') renderProgress();
+  if (id === 'screen-lift') renderLift();
+  if (id === 'screen-history') renderCalendar();
+}
+
+// ─── Formatting ───────────────────────────────────────────────────────────────
+function fmtNum(n) { return String(Math.round(n * 10) / 10); }
+function setText(kind, w, r) {
+  if (kind === 'bw')   return `${w > 0 ? `BW+${fmtNum(w)}` : 'BW'} × ${r}`;
+  if (kind === 'time') return `${w > 0 ? `${fmtNum(w)} kg × ` : ''}${r}s`;
+  return `${fmtNum(w)} kg × ${r}`;
+}
+function prText(kind, pr) {
+  if (pr.type === 'volume') return `${pr.label} · ${Math.round(pr.vol).toLocaleString('en-GB')} kg`;
+  return `${pr.label} · ${setText(kind, pr.w, pr.r)}`;
+}
+function shortDate(iso) { return dateOf(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }); }
+function prCountBetween(from, to) {
+  return liftEvents.filter(e => e.date >= from && e.date <= to).reduce((n, e) => n + e.prs.length, 0);
+}
+function prDates() {
+  const m = {};
+  liftEvents.forEach(e => { m[e.date] = (m[e.date] || 0) + e.prs.length; });
+  return m;
+}
+
+// ─── Session screen: progress strip + live PR badges ──────────────────────────
+function renderProgStrip() {
+  const el = document.getElementById('prog-strip');
+  if (!el) return;
+  if (!liftIndex) { el.innerHTML = `<span>Lifts &amp; records</span><span class="go">Open &rsaquo;</span>`; return; }
+  // Rolling 30 days, not the calendar month: on the 2nd "0 this month" reads as failure.
+  const today = todayISO();
+  const n = prCountBetween(addDays(today, -29), today);
+  const last = liftEvents.length ? liftEvents[liftEvents.length - 1] : null;
+  const lastTxt = last ? ` &middot; last ${shortDate(last.date)}` : '';
+  el.innerHTML = `<span>&#x1F3C6; <b>${n}</b> PR${n === 1 ? '' : 's'} in 30 days${lastTxt}</span><span class="go">Progress &rsaquo;</span>`;
+}
+
+// Recomputes every set label of the open day: done tick + PR badge. Sets are
+// judged in order against history AND the sets already logged above them, so
+// two identical sets never both get a trophy.
+function refreshPrBadges() {
+  if (!plan || !plan.exercises) return;
+  const live = {};
+  plan.exercises.forEach((raw, ei) => {
+    const ex = effEx(raw, ei);
+    const light = isLightEntry({ day: plan.day_type || currentDay }, { n: ex.name });
+    const key = light ? null : liftKey(ex.name, hasVariants(raw) ? currentVariant(raw, ei) : null);
+    const kind = key ? liftKind(key) : 'weight';
+    for (let si = 0; si < ex.target_sets; si++) {
+      const lbl = document.getElementById(`lbl-${ei}-${si}`);
+      if (!lbl) continue;
+      const k = setKey(ei, si);
+      const repsRaw = ls(`${k}_reps`);
+      const done = repsRaw !== '';
+      let badge = '';
+      if (done && key && liftState) {
+        const r = parseInt(repsRaw);
+        const w = parseFloat(ls(`${k}_weight`)) || (ex.target_weight_kg === 0 ? 0 : null);
+        if (r > 0 && w != null && !(kind === 'weight' && !(w > 0))) {
+          const st = live[key] || (live[key] = cloneLiftState(liftState[key]));
+          const pr = judgeSet(st, kind, w, r);
+          absorbSet(st, w, r);
+          if (pr) badge = `<span class="pr-badge">&#x1F3C6; ${pr.label}</span>`;
+        }
+      }
+      lbl.classList.toggle('completed', done);
+      lbl.innerHTML = `${done ? '&#x2713; Set ' : 'Set '}${si + 1}${badge}`;
+    }
+  });
+}
+
+function onWeightChange(storeKey, value) {
+  persist(storeKey + '_weight', value);
+  refreshPrBadges();
+}
+
+// ─── After save: what this session set ────────────────────────────────────────
+function renderSuccessPrs(lifts) {
+  const host = document.getElementById('success-prs');
+  const withPr = (lifts || []).filter(L => L.prs.length);
+  const n = withPr.reduce((a, L) => a + L.prs.length, 0);
+  document.getElementById('success-icon').innerHTML = n ? '&#x1F3C6;' : '&#x2705;';
+  document.getElementById('success-title').textContent = n ? `${n} new PR${n === 1 ? '' : 's'}!` : 'Session saved!';
+  if (!n) { host.innerHTML = ''; return; }
+  host.innerHTML = `<div class="card success-prs">${withPr.map(L => `
+    <div class="pr-item" data-k="${escapeHtml(L.key)}" onclick="openLift(this.dataset.k)">
+      <div class="what"><b>${escapeHtml(L.key)}</b><br>${sortPrs(L.prs).map(p => `<span class="tag">&#x1F3C6; ${escapeHtml(prText(L.kind, p))}</span>`).join('<br>')}</div>
+    </div>`).join('')}</div>`;
+}
+
+// Adds the saved session to the cache so Progress shows it straight away.
+function absorbSavedSession(session, filename, sha) {
+  const compact = compactSession(session, filename);
+  const lifts = liftState ? scoreSession(compact, JSON.parse(JSON.stringify(liftState))) : [];
+  const cache = readLiftCache();
+  cache[filename] = { sha: sha || '', s: compact };
+  writeLiftCache(cache);
+  if (liftFiles && !liftFiles.some(f => f.name === filename)) liftFiles.push({ name: filename, sha });
+  else if (liftFiles) liftFiles.forEach(f => { if (f.name === filename) f.sha = sha; });
+  applyLiftCache(cache);
+  return lifts;
+}
+
+// ─── Progress screen ──────────────────────────────────────────────────────────
+function liftList() {
+  return Object.values(liftIndex || {}).filter(it => it.points.length)
+    .sort((a, b) => b.points[b.points.length - 1].date.localeCompare(a.points[a.points.length - 1].date)
+                 || a.key.localeCompare(b.key));
+}
+
+function renderProgress() {
+  const host = document.getElementById('progress-body');
+  if (!liftIndex) {
+    host.innerHTML = `<div class="loading"><div class="spinner"></div><div>Loading your lift history&hellip;</div></div>`;
+    loadLiftHistory();
+    return;
+  }
+  const today = todayISO(), [mFirst, mLast] = monthBounds(today);
+  const [pFirst, pLast] = monthBounds(addDays(mFirst, -1));
+  const lifts = liftList();
+  const tiles = [
+    ['PRs, 30 days', prCountBetween(addDays(today, -29), today), `${prCountBetween(mFirst, mLast)} so far this month`],
+    ['PRs last month', prCountBetween(pFirst, pLast), dateOf(pFirst).toLocaleDateString('en-GB', { month: 'long' })],
+    ['Sessions', liftSessions.length, `since ${shortDate(liftSessions[0]?.date || today)}`],
+    ['Lifts tracked', lifts.length, 'tap one below'],
+  ];
+  const recent = liftEvents.slice(-10).reverse();
+  host.innerHTML = `
+    <div class="stat-grid">${tiles.map(([k, v, s]) =>
+      `<div class="stat-tile"><div class="k">${k}</div><div class="v">${v}</div><div class="s">${escapeHtml(s)}</div></div>`).join('')}</div>
+    <div class="section-label">Recent PRs</div>
+    <div class="card">${recent.length ? recent.map(e => {
+      const best = sortPrs(e.prs)[0];
+      const more = e.prs.length > 1 ? ` <span class="dim">+${e.prs.length - 1} more</span>` : '';
+      return `<div class="pr-item" data-k="${escapeHtml(e.key)}" onclick="openLift(this.dataset.k)">
+        <div class="when">${shortDate(e.date)}</div>
+        <div class="what"><b>${escapeHtml(e.key)}</b><br><span class="tag">&#x1F3C6; ${escapeHtml(prText(e.kind, best))}</span>${more}</div>
+      </div>`;
+    }).join('') : '<div class="hint" style="margin:0">No PRs yet. They show up from your second session of a lift.</div>'}</div>
+    <div class="section-label">Exercises</div>
+    <div class="card">
+      <input type="text" id="lift-search" placeholder="Search exercises" value="${escapeHtml(progressFilter)}"
+        oninput="progressFilter = this.value; renderLiftRows()" autocomplete="off" autocorrect="off" spellcheck="false">
+      <div id="lift-rows"></div>
+    </div>`;
+  renderLiftRows();
+}
+
+function renderLiftRows() {
+  const q = progressFilter.trim().toLowerCase();
+  const lifts = liftList().filter(it => !q || it.key.toLowerCase().includes(q));
+  const today = todayISO();
+  document.getElementById('lift-rows').innerHTML = lifts.map(it => {
+    const last = it.points[it.points.length - 1];
+    const best = last.sets.filter(x => it.kind !== 'weight' || x.w > 0)
+      .sort((a, b) => (b.w - a.w) || (b.r - a.r))[0];
+    const ago = daysSince(last.date);
+    const prs = it.points.reduce((n, p) => n + p.prs.length, 0);
+    const m = defaultMetric(it);
+    return `<div class="lift-row" data-k="${escapeHtml(it.key)}" onclick="openLift(this.dataset.k)">
+      <div class="info">
+        <div class="nm">${escapeHtml(it.key)}</div>
+        <div class="mt">${best ? setText(it.kind, best.w, best.r) : ''} &middot; ${last.date === today ? 'today' : `${ago}d ago`} &middot; ${it.points.length}&times;${prs ? ` &middot; <span class="pr-count">&#x1F3C6; ${prs}</span>` : ''}</div>
+      </div>
+      ${sparkSvg(it.points.map(p => metricVal(p, m)))}
+    </div>`;
+  }).join('') || '<div class="hint" style="margin:0">No match.</div>';
+}
+
+function sparkSvg(vals) {
+  if (vals.length < 2) return '<svg width="72" height="26"></svg>';
+  const lo = Math.min(...vals), hi = Math.max(...vals), span = hi - lo || 1;
+  const pts = vals.map((v, i) => [3 + i * 66 / (vals.length - 1), 23 - (v - lo) / span * 20]);
+  const [lx, ly] = pts[pts.length - 1];
+  return `<svg width="72" height="26" viewBox="0 0 72 26" aria-hidden="true">
+    <polyline points="${pts.map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}" fill="none" stroke="#818cf8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="${lx.toFixed(1)}" cy="${ly.toFixed(1)}" r="3" fill="#818cf8"/></svg>`;
+}
+
+// ─── Lift detail screen ───────────────────────────────────────────────────────
+const LIFT_METRICS = {
+  weight: [['e1rm', 'Est. 1RM'], ['top', 'Heaviest'], ['vol', 'Volume']],
+  bw:     [['top', 'Added weight'], ['maxR', 'Most reps']],
+  time:   [['maxR', 'Longest (s)'], ['top', 'Heaviest']],
+};
+function defaultMetric(it) {
+  // Loaded bodyweight moves (pull-ups at BW+10 x 5) progress on load, not reps.
+  if (it.kind === 'bw') return it.points.some(p => p.top > 0) ? 'top' : 'maxR';
+  if (it.kind !== 'weight') return 'maxR';
+  return it.points.filter(p => p.e1rm > 0).length * 2 >= it.points.length ? 'e1rm' : 'top';
+}
+function metricVal(p, m) { return m === 'vol' ? p.vol : p[m]; }
+function metricFmt(m, v) {
+  if (m === 'maxR') return String(v);
+  if (m === 'vol') return `${Math.round(v).toLocaleString('en-GB')} kg`;
+  return `${fmtNum(v)} kg`;
+}
+
+function openLift(key) {
+  if (!liftIndex || !liftIndex[key]) return;
+  currentLift = key;
+  liftMetric = defaultMetric(liftIndex[key]);
+  liftPick = null;
+  showScreen('lift');
+}
+function setLiftMetric(m) { liftMetric = m; liftPick = null; renderLift(); }
+function pickLiftPoint(i) { liftPick = i; renderLiftChart(); }
+
+function renderLift() {
+  const it = liftIndex && liftIndex[currentLift];
+  if (!it) { showScreen('progress'); return; }
+  const pts = it.points;
+  document.getElementById('lift-title').textContent = it.key;
+  const kindNote = it.kind === 'bw' ? ' · weight = added load' : it.kind === 'time' ? ' · reps = seconds' : '';
+  document.getElementById('lift-sub').textContent =
+    `${pts.length} session${pts.length === 1 ? '' : 's'} since ${shortDate(pts[0].date)}${kindNote}`;
+  const metrics = LIFT_METRICS[it.kind];
+  if (!metrics.some(([m]) => m === liftMetric)) liftMetric = defaultMetric(it);
+
+  const since = addDays(todayISO(), -56);
+  const all = liftRecords(it, null), recent = liftRecords(it, since);
+  const recRows = all.map((r, i) => {
+    const rc = recent[i];
+    return `<tr><td>${r.label}</td><td>${r.text}<div class="dim">${r.date ? shortDate(r.date) : ''}</div></td>
+      <td>${rc && rc.text !== '—' ? rc.text : '<span class="dim">—</span>'}</td></tr>`;
+  }).join('');
+
+  const repTable = repsAtWeight(it);
+  const hist = pts.slice().reverse().map(p => `
+    <div class="sess-item">
+      <div class="d">${dateOf(p.date).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })} &middot; ${escapeHtml(dayShort(p.day))}${p.rpe ? ` &middot; RPE ${p.rpe}` : ''}</div>
+      <div class="sets">${p.sets.map(s => s.pr
+        ? `<span class="pr">${setText(it.kind, s.w, s.r)} &#x1F3C6;</span>`
+        : setText(it.kind, s.w, s.r)).join(' &nbsp;&middot;&nbsp; ')}</div>
+      ${p.prs.length ? `<div class="sess-prs">${sortPrs(p.prs).map(x => escapeHtml(x.type === 'volume' ? prText(it.kind, x) : x.label)).join(' &middot; ')}</div>` : ''}
+    </div>`).join('');
+
+  document.getElementById('lift-body').innerHTML = `
+    <div class="card">
+      <div class="chip-row metric-row">${metrics.map(([m, label]) =>
+        `<button class="chip${m === liftMetric ? ' sel' : ''}" onclick="setLiftMetric('${m}')">${label}</button>`).join('')}</div>
+      <div class="chart-wrap" id="lift-chart"></div>
+      <div class="chart-readout" id="lift-readout"></div>
+      <div class="legend"><span><i style="background:#818cf8;border-radius:50%"></i>Session</span><span><i style="background:#fbbf24;border-radius:50%"></i>Set a PR</span></div>
+    </div>
+    <div class="section-label">Records</div>
+    <div class="card"><table class="hist rec">
+      <tr><th></th><th>All-time</th><th>Last 8 wk</th></tr>${recRows}</table></div>
+    ${repTable}
+    <div class="section-label">History</div>
+    <div class="card">${hist}</div>
+    <div class="page-bottom-spacer"></div>`;
+  renderLiftChart();
+}
+
+// Records over the whole history, or from `since` on.
+function liftRecords(it, since) {
+  const pts = it.points.filter(p => !since || p.date >= since);
+  const sets = [];
+  pts.forEach(p => p.sets.forEach(s => { if (it.kind !== 'weight' || s.w > 0) sets.push(Object.assign({ date: p.date }, s)); }));
+  const best = (score) => sets.reduce((b, s) => (score(s) > (b ? score(b) : -Infinity) ? s : b), null);
+  const row = (label, s, text) => ({ label, date: s ? s.date : null, text: s ? text(s) : '—' });
+  const heaviest = best(s => s.w * 1000 + s.r);
+  const mostReps = best(s => s.r * 1000 + s.w);
+  if (it.kind === 'bw') return [
+    row('Most added weight', heaviest && heaviest.w > 0 ? heaviest : null, s => setText('bw', s.w, s.r)),
+    row('Most reps', mostReps, s => setText('bw', s.w, s.r)),
+  ];
+  if (it.kind === 'time') return [
+    row('Heaviest', heaviest && heaviest.w > 0 ? heaviest : null, s => setText('time', s.w, s.r)),
+    row('Longest hold', mostReps, s => setText('time', s.w, s.r)),
+  ];
+  const bestE = best(s => e1rm(s.w, s.r));
+  const bestSet = best(s => s.w * s.r);
+  const volP = pts.reduce((b, p) => (!b || p.vol > b.vol ? p : b), null);
+  return [
+    row('Heaviest', heaviest, s => setText('weight', s.w, s.r)),
+    row('Est. 1RM', bestE && e1rm(bestE.w, bestE.r) > 0 ? bestE : null, s => `${fmtNum(e1rm(s.w, s.r))} kg`),
+    row('Best set', bestSet, s => setText('weight', s.w, s.r)),
+    row('Session volume', volP, () => `${Math.round(volP.vol).toLocaleString('en-GB')} kg`),
+    row('Most reps', mostReps, s => setText('weight', s.w, s.r)),
+  ];
+}
+
+// Best reps at each load: the table double progression is played against.
+function repsAtWeight(it) {
+  if (it.kind === 'time' && it.points.every(p => p.top === 0)) return '';
+  const m = {};
+  it.points.forEach(p => p.sets.forEach(s => {
+    if (it.kind === 'weight' && !(s.w > 0)) return;
+    if (!m[s.w] || s.r > m[s.w].r) m[s.w] = { r: s.r, date: p.date };
+  }));
+  const rows = Object.keys(m).map(Number).sort((a, b) => b - a).slice(0, 8);
+  if (rows.length < 2) return '';
+  const unit = it.kind === 'time' ? 'Seconds' : 'Reps';
+  const wLabel = w => it.kind === 'bw' ? (w > 0 ? `BW+${fmtNum(w)}` : 'BW') : `${fmtNum(w)} kg`;
+  return `<div class="section-label">Best ${unit.toLowerCase()} at each weight</div>
+    <div class="card"><table class="hist"><tr><th>Weight</th><th>${unit}</th><th>When</th></tr>
+    ${rows.map(w => `<tr><td>${wLabel(w)}</td><td>${m[w].r}</td><td class="dim">${shortDate(m[w].date)}</td></tr>`).join('')}
+    </table></div>`;
+}
+
+function niceStep(raw) {
+  const p = Math.pow(10, Math.floor(Math.log10(raw)));
+  const f = raw / p;
+  return (f < 1.5 ? 1 : f < 3 ? 2 : f < 7 ? 5 : 10) * p;
+}
+
+function renderLiftChart() {
+  const it = liftIndex[currentLift];
+  const m = liftMetric;
+  const pts = it.points.map((p, i) => ({ p, i, v: metricVal(p, m) })).filter(d => d.v > 0 || m === 'top');
+  const host = document.getElementById('lift-chart');
+  const out = document.getElementById('lift-readout');
+  if (!pts.length) { host.innerHTML = '<div class="hint">Nothing to chart for this measure.</div>'; out.textContent = ''; return; }
+
+  const W = 340, H = 190, L = 40, R = 14, T = 14, B = 26;
+  const vals = pts.map(d => d.v);
+  let lo = Math.min(...vals), hi = Math.max(...vals);
+  if (hi === lo) { lo = Math.max(0, lo - 1); hi = hi + 1; }
+  const step = niceStep((hi - lo) / 3);
+  lo = Math.max(0, Math.floor(lo / step) * step);
+  hi = Math.ceil(hi / step) * step;
+  const t0 = dateOf(pts[0].p.date).getTime(), t1 = dateOf(pts[pts.length - 1].p.date).getTime();
+  const x = d => t1 === t0 ? (L + W - R) / 2 : L + (dateOf(d.p.date).getTime() - t0) / (t1 - t0) * (W - R - L);
+  const y = v => T + (1 - (v - lo) / (hi - lo)) * (H - T - B);
+
+  let grid = '';
+  for (let v = lo; v <= hi + step / 2; v += step) {
+    grid += `<line x1="${L}" x2="${W - R}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" stroke="#2d3748" stroke-width="1"/>`
+          + `<text x="${L - 6}" y="${(y(v) + 4).toFixed(1)}" text-anchor="end" font-size="10" fill="#6b7280">${fmtNum(v)}</text>`;
+  }
+  const xl = [pts[0], pts[pts.length - 1]];
+  if (pts.length > 4) xl.splice(1, 0, pts[Math.floor(pts.length / 2)]);
+  const xLabels = (pts.length === 1 ? [pts[0]] : xl).map((d, k, a) => {
+    const anchor = a.length === 1 ? 'middle' : k === 0 ? 'start' : k === a.length - 1 ? 'end' : 'middle';
+    return `<text x="${x(d).toFixed(1)}" y="${H - 6}" text-anchor="${anchor}" font-size="10" fill="#6b7280">${shortDate(d.p.date)}</text>`;
+  }).join('');
+
+  const line = pts.length > 1
+    ? `<polyline points="${pts.map(d => `${x(d).toFixed(1)},${y(d.v).toFixed(1)}`).join(' ')}" fill="none" stroke="#818cf8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`
+    : '';
+  const sel = liftPick != null ? pts.find(d => d.i === liftPick) : null;
+  const cross = sel ? `<line x1="${x(sel).toFixed(1)}" x2="${x(sel).toFixed(1)}" y1="${T}" y2="${H - B}" stroke="#4b5563" stroke-width="1" stroke-dasharray="3 3"/>` : '';
+  const dots = pts.map(d => {
+    const pr = d.p.prs.length > 0, on = sel && sel.i === d.i;
+    return `<circle cx="${x(d).toFixed(1)}" cy="${y(d.v).toFixed(1)}" r="${on ? 6 : pr ? 5 : 4}" fill="${pr ? '#fbbf24' : '#818cf8'}" stroke="#1f2937" stroke-width="2"/>`;
+  }).join('');
+  const hits = pts.map(d =>
+    `<circle cx="${x(d).toFixed(1)}" cy="${y(d.v).toFixed(1)}" r="14" fill="transparent" style="cursor:pointer" onclick="pickLiftPoint(${d.i})"/>`).join('');
+  const last = pts[pts.length - 1];
+  const lastLbl = !sel ? `<text x="${Math.min(x(last), W - R).toFixed(1)}" y="${(y(last.v) - 10).toFixed(1)}" text-anchor="end" font-size="11" font-weight="700" fill="#e5e7eb">${metricFmt(m, last.v)}</text>` : '';
+
+  host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${escapeHtml(it.key)} over time">${grid}${xLabels}${cross}${line}${dots}${lastLbl}${hits}</svg>`;
+
+  const d = sel || last;
+  const p = d.p;
+  const sets = p.sets.map(s => setText(it.kind, s.w, s.r)).join(', ');
+  const prs = p.prs.length ? `<br><span class="tag">&#x1F3C6; ${sortPrs(p.prs).map(x => escapeHtml(x.label)).join(', ')}</span>` : '';
+  out.innerHTML = `<b>${shortDate(p.date)}</b> &middot; ${metricFmt(m, d.v)}${sel ? '' : ' <span class="dim">(latest &middot; tap a point)</span>'}<br><span class="dim">${sets}</span>${prs}`;
+}
+
 
 // ─── Helpers ──────────────────────────────────────────────────────────────────
 function ls(k)       { return localStorage.getItem(k) || ''; }
