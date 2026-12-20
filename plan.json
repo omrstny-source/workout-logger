@@ -27,15 +27,15 @@
     "A": {
       "date": "2026-11-24",
       "day_type": "A",
-      "session_notes": "BACK FROM THE WRIST BREAK. Shoulder press 55 top / 50-45 back-off, pulldown 45, preacher drop starts at 30 (about 80% of before). Leg curl and side bend unchanged. Wear the wrist brace on every pressing, curling, pulling and holding exercise. Sharp pain in the wrist = stop THAT exercise (not the session) and note it. Next time each lift goes straight back to its old number if this one felt fine (RPE 8 or less, no pain).\n\nBefore the break: Back-off shoulder press now splits: 60 then 55 (set 2 gave 6 at 60). Pulldown 55, side bend now the 45 deg roman chair by default (DB 25 stays as a variant), preacher starts at 40. Shoulder press top holds at 70, pec deck 40. Leg curl was not logged last time, holds at 50. Pulldown: elbows to the back pockets, stop the set when form breaks. Warm-up stays: hips, knees, hamstrings.",
+      "session_notes": "BACK FROM THE WRIST BREAK. Shoulder press 60 top / 50-45 back-off, pulldown 45, preacher drop starts at 35 (10-20% under before). Leg curl and side bend unchanged. Wear the wrist brace on every pressing, curling, pulling and holding exercise. Sharp pain in the wrist = stop THAT exercise (not the session) and note it. Next time each lift goes straight back to its old number if this one felt fine (RPE 8 or less, no pain).\n\nBefore the break: Back-off shoulder press now splits: 60 then 55 (set 2 gave 6 at 60). Pulldown 55, side bend now the 45 deg roman chair by default (DB 25 stays as a variant), preacher starts at 40. Shoulder press top holds at 70, pec deck 40. Leg curl was not logged last time, holds at 50. Pulldown: elbows to the back pockets, stop the set when form breaks. Warm-up stays: hips, knees, hamstrings.",
       "exercises": [
         {
           "name": "Shoulder Press - top set",
           "target_sets": 1,
           "target_reps": "5",
-          "target_weight_kg": 55,
+          "target_weight_kg": 60,
           "rest_sec": 150,
-          "notes": "Wrist return week: 55 kg (was 70). Back to 70 next time if the wrist stays quiet. Machine: 70x5 at RPE 9 on 11-23 -> hold 70 until it is RPE 7, then 75. Barbell/DB variants: weights do not carry.",
+          "notes": "Wrist return week: 60 kg (was 70). Back to 70 next time if the wrist stays quiet. Machine: 70x5 at RPE 9 on 11-23 -> hold 70 until it is RPE 7, then 75. Barbell/DB variants: weights do not carry.",
           "variants": [
             "Machine shoulder press",
             "Barbell OHP in rack",
@@ -125,9 +125,9 @@
           "name": "Machine Preacher Curl (drop set)",
           "target_sets": 3,
           "target_reps": "to failure",
-          "target_weight_kg": 30,
+          "target_weight_kg": 35,
           "rest_sec": 0,
-          "notes": "Wrist return week: 30 kg (was 40). Back to 40 next time if the wrist stays quiet. First drop hit 12 at 35 on 11-23 -> start back at 40, then 25, then 15. All to failure. If the first drop is under 10 at 40, go back to 35.",
+          "notes": "Wrist return week: 35 kg (was 40). Back to 40 next time if the wrist stays quiet. First drop hit 12 at 35 on 11-23 -> start back at 40, then 25, then 15. All to failure. If the first drop is under 10 at 40, go back to 35.",
           "variants": [
             "Machine preacher",
             "DB/EZ on preacher bench",
@@ -135,7 +135,7 @@
           ],
           "sets": [
             {
-              "weight_kg": 30
+              "weight_kg": 35
             },
             {
               "weight_kg": 20
@@ -150,15 +150,15 @@
     "B": {
       "date": "2026-11-24",
       "day_type": "B",
-      "session_notes": "BACK FROM THE WRIST BREAK. Bench 65 top / 55-50 back-off, incline curl drop starts at 10 (about 80%). Hip thrust, reverse hack, cable row and woodchop unchanged. Wear the wrist brace on every pressing, curling, pulling and holding exercise. Sharp pain in the wrist = stop THAT exercise (not the session) and note it. Next time each lift goes straight back to its old number if this one felt fine (RPE 8 or less, no pain).\n\nBefore the break: Bench top 80 now for 4 reps, back-off set 1 up to 67.5, reverse hack 30 -> 35 (2x8), hip thrust holds at 40 (RPE 9), cable row starts at 15. Hip Thrust stays 2nd, right after bench: it is your main glute lift. Short on time: cut the row, never the hip thrust.",
+      "session_notes": "BACK FROM THE WRIST BREAK. Bench 67.5 top / 57.5-52.5 back-off, incline curl drop starts at 10 (10-20% under before). Hip thrust, reverse hack, cable row and woodchop unchanged. Wear the wrist brace on every pressing, curling, pulling and holding exercise. Sharp pain in the wrist = stop THAT exercise (not the session) and note it. Next time each lift goes straight back to its old number if this one felt fine (RPE 8 or less, no pain).\n\nBefore the break: Bench top 80 now for 4 reps, back-off set 1 up to 67.5, reverse hack 30 -> 35 (2x8), hip thrust holds at 40 (RPE 9), cable row starts at 15. Hip Thrust stays 2nd, right after bench: it is your main glute lift. Short on time: cut the row, never the hip thrust.",
       "exercises": [
         {
           "name": "Plate Loaded Bench Press - top set",
           "target_sets": 1,
           "target_reps": "4",
-          "target_weight_kg": 65,
+          "target_weight_kg": 67.5,
           "rest_sec": 180,
-          "notes": "Wrist return week: 65 kg (was 80). Back to 80 next time if the wrist stays quiet. 80x3 at RPE 8 on 11-24 (was RPE 9 on 11-18). Now 80x4: earn the 4th rep before the jump to 85 (+2.5 per side, no 1.25 plates).",
+          "notes": "Wrist return week: 67.5 kg (was 80). Back to 80 next time if the wrist stays quiet. 80x3 at RPE 8 on 11-24 (was RPE 9 on 11-18). Now 80x4: earn the 4th rep before the jump to 85 (+2.5 per side, no 1.25 plates).",
           "variants": [
             "Plate loaded bench",
             "Chest press machine",
@@ -169,9 +169,9 @@
           "name": "Plate Loaded Bench Press - back-off",
           "target_sets": 2,
           "target_reps": "7",
-          "target_weight_kg": 55,
+          "target_weight_kg": 57.5,
           "rest_sec": 120,
-          "notes": "Wrist return week: 55 kg (was 67.5). Back to 67.5 next time if the wrist stays quiet. 62.5x7 both sets, RPE 7 on 11-24. Plate step is +5, so per-set: set 1 goes to 67.5 x 7, set 2 stays 62.5 x 7. When set 1 at 67.5 is RPE 8 or less, move set 2 up too. First rep of each set paused 2 s.",
+          "notes": "Wrist return week: 57.5 kg (was 67.5). Back to 67.5 next time if the wrist stays quiet. 62.5x7 both sets, RPE 7 on 11-24. Plate step is +5, so per-set: set 1 goes to 67.5 x 7, set 2 stays 62.5 x 7. When set 1 at 67.5 is RPE 8 or less, move set 2 up too. First rep of each set paused 2 s.",
           "variants": [
             "Plate loaded bench",
             "Chest press machine",
@@ -179,10 +179,10 @@
           ],
           "sets": [
             {
-              "weight_kg": 55
+              "weight_kg": 57.5
             },
             {
-              "weight_kg": 50
+              "weight_kg": 52.5
             }
           ]
         },
@@ -295,7 +295,7 @@
     "C": {
       "date": "2026-11-24",
       "day_type": "C",
-      "session_notes": "BACK FROM THE WRIST BREAK. Pull-up top set at bodyweight (no belt), DB incline 17.5, hammer curl 12.5. Back extension and woodchop unchanged. Wear the wrist brace on every pressing, curling, pulling and holding exercise. Sharp pain in the wrist = stop THAT exercise (not the session) and note it. Next time each lift goes straight back to its old number if this one felt fine (RPE 8 or less, no pain).\n\nBefore the break: Back extension +2.5 (7.5); pull-up top holds at 10 (RPE 8), DB incline holds at 22.5 (3x10 but RPE 10), woodchop holds at 24 (RPE 6, next stack step unconfirmed), hammer curl holds at 15 (RPE 8). Low-to-high woodchop: yes, it is already a listed variant; it hits the obliques from the other direction, so swapping it in some weeks is fine (log it as its own variant). Back extension is glute-biased (toes out, upper back rounded) and is your lower-glute builder. Wrist + reverse curl still go in the back extension rests.",
+      "session_notes": "BACK FROM THE WRIST BREAK. Pull-up top set at bodyweight (no belt), DB incline 20, hammer curl 12.5. Back extension and woodchop unchanged. Wear the wrist brace on every pressing, curling, pulling and holding exercise. Sharp pain in the wrist = stop THAT exercise (not the session) and note it. Next time each lift goes straight back to its old number if this one felt fine (RPE 8 or less, no pain).\n\nBefore the break: Back extension +2.5 (7.5); pull-up top holds at 10 (RPE 8), DB incline holds at 22.5 (3x10 but RPE 10), woodchop holds at 24 (RPE 6, next stack step unconfirmed), hammer curl holds at 15 (RPE 8). Low-to-high woodchop: yes, it is already a listed variant; it hits the obliques from the other direction, so swapping it in some weeks is fine (log it as its own variant). Back extension is glute-biased (toes out, upper back rounded) and is your lower-glute builder. Wrist + reverse curl still go in the back extension rests.",
       "exercises": [
         {
           "name": "Pull-Up Parallel Close Grip - top set",
@@ -325,9 +325,9 @@
           "name": "DB Incline Bench Press",
           "target_sets": 3,
           "target_reps": "10",
-          "target_weight_kg": 17.5,
+          "target_weight_kg": 20,
           "rest_sec": 90,
-          "notes": "Wrist return week: 17.5 kg (was 22.5). Back to 22.5 next time if the wrist stays quiet. Holds at 22.5: 10/10/9 at RPE 10 on 11-21. Go for 3x10 clean before adding. If this gym tops out at 20 kg DBs, stay at 20 and go for 3x12.",
+          "notes": "Wrist return week: 20 kg (was 22.5). Back to 22.5 next time if the wrist stays quiet. Holds at 22.5: 10/10/9 at RPE 10 on 11-21. Go for 3x10 clean before adding. If this gym tops out at 20 kg DBs, stay at 20 and go for 3x12.",
           "variants": [
             "DB incline",
             "Incline press machine",
@@ -364,7 +364,7 @@
     "D": {
       "date": "2026-11-24",
       "day_type": "D",
-      "session_notes": "BACK FROM THE WRIST BREAK, and D is next. Dips at bodyweight (or the seated dip machine if the wrist complains), face pull 35, suitcase 22.5 DB / 20 KB, lateral raise drop starts at 7.5. Hip thrust and leg curl unchanged. Wear the wrist brace on every pressing, curling, pulling and holding exercise. Sharp pain in the wrist = stop THAT exercise (not the session) and note it. Next time each lift goes straight back to its old number if this one felt fine (RPE 8 or less, no pain).\n\nBefore the break: Hip thrust 40 -> 45, dip 5 -> 7.5, lateral raise first drop 7.5 -> 10; seated leg curl 50 and reverse pec deck 19 hold (RPE 9), suitcase holds 30 x 75 s (RPE 9). 11-27: you switched to seated leg curl (lying pulled hair/skin, no full range) and reverse pec deck (more rear delt than face pull); both now have their own targets. Hip thrust - heavy is 3 x 8 here vs 3 x 12 on B, leave at least one day between B and D so the glutes recover. Lying Leg Curl alternates with Face Pull (curl set, face pull set, back).",
+      "session_notes": "BACK FROM THE WRIST BREAK, and D is next. Dips at bodyweight (or the seated dip machine if the wrist complains), face pull 40, suitcase 25 DB / 20 KB, lateral raise drop starts at 7.5. Hip thrust and leg curl unchanged. Wear the wrist brace on every pressing, curling, pulling and holding exercise. Sharp pain in the wrist = stop THAT exercise (not the session) and note it. Next time each lift goes straight back to its old number if this one felt fine (RPE 8 or less, no pain).\n\nBefore the break: Hip thrust 40 -> 45, dip 5 -> 7.5, lateral raise first drop 7.5 -> 10; seated leg curl 50 and reverse pec deck 19 hold (RPE 9), suitcase holds 30 x 75 s (RPE 9). 11-27: you switched to seated leg curl (lying pulled hair/skin, no full range) and reverse pec deck (more rear delt than face pull); both now have their own targets. Hip thrust - heavy is 3 x 8 here vs 3 x 12 on B, leave at least one day between B and D so the glutes recover. Lying Leg Curl alternates with Face Pull (curl set, face pull set, back).",
       "exercises": [
         {
           "name": "Hip Thrust - heavy",
@@ -415,9 +415,9 @@
           "name": "Face Pull",
           "target_sets": 3,
           "target_reps": "12",
-          "target_weight_kg": 35,
+          "target_weight_kg": 40,
           "rest_sec": 60,
-          "notes": "Wrist return week: 35 kg (was 45). Back to 45 next time if the wrist stays quiet. 40x12 was RPE 7 -> 45 (you have used 45 before). Alternate with the Lying Leg Curl above.",
+          "notes": "Wrist return week: 40 kg (was 45). Back to 45 next time if the wrist stays quiet. 40x12 was RPE 7 -> 45 (you have used 45 before). Alternate with the Lying Leg Curl above.",
           "variants": [
             "Cable rope face pull",
             "Reverse pec deck"
@@ -435,9 +435,9 @@
           "name": "Suitcase Hold (straps)",
           "target_sets": 3,
           "target_reps": "75",
-          "target_weight_kg": 22.5,
+          "target_weight_kg": 25,
           "rest_sec": 60,
-          "notes": "Wrist return week: 22.5 kg (was 30). Back to 30 next time if the wrist stays quiet. 3 sets for the obliques. 30 kg x 75 s per side was RPE 9 (11-27): hold 75 s. If the gym has no 30, hold 27.5 for 75 s (log the weight). Stand tall, do not lean away from the bell. This also loads the quadratus lumborum, the deep muscle on the back part of your side, on the side opposite the bell.",
+          "notes": "Wrist return week: 25 kg (was 30). Back to 30 next time if the wrist stays quiet. 3 sets for the obliques. 30 kg x 75 s per side was RPE 9 (11-27): hold 75 s. If the gym has no 30, hold 27.5 for 75 s (log the weight). Stand tall, do not lean away from the bell. This also loads the quadratus lumborum, the deep muscle on the back part of your side, on the side opposite the bell.",
           "variants": [
             "DB",
             "Kettlebell"
@@ -744,7 +744,7 @@
   "warmup_quick_note": "~4 min evening version. Couch stretch every day, plus 2 drills for that day's lifts. Never a replacement for the full block when there is time.",
   "wrist_return": {
     "since": "2026-12-20",
-    "rule": "Return week after the 2026-12-02 wrist break (2+ weeks rest, brace bought, no doctor visit). Lifts listed in restore run at ~80%. After the first A-D log of a listed lift: all sets at target reps, rpe_last_set <= 8 and no wrist pain in notes -> set its targets straight back to the restore values and delete that entry. RPE 9+ or reps short -> hold the reduced load. Wrist pain in notes -> hold and flag. Delete wrist_return when restore is empty.",
+    "rule": "Return week after the 2026-12-02 wrist break (2+ weeks rest, brace bought, no doctor visit). Lifts listed in restore run 10-20% under their old load. After the first A-D log of a listed lift: all sets at target reps, rpe_last_set <= 8 and no wrist pain in notes -> set its targets straight back to the restore values and delete that entry. RPE 9+ or reps short -> hold the reduced load. Wrist pain in notes -> hold and flag. Delete wrist_return when restore is empty.",
     "restore": {
       "A": {
         "Shoulder Press - top set": {
