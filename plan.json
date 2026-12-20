@@ -27,15 +27,15 @@
     "A": {
       "date": "2026-11-24",
       "day_type": "A",
-      "session_notes": "BACK FROM THE WRIST BREAK. Shoulder press 60 top / 50-45 back-off, pulldown 45, preacher drop starts at 35 (10-20% under before). Leg curl and side bend unchanged. Wear the wrist brace on every pressing, curling, pulling and holding exercise. Sharp pain in the wrist = stop THAT exercise (not the session) and note it. Next time each lift goes straight back to its old number if this one felt fine (RPE 8 or less, no pain).\n\nBefore the break: Back-off shoulder press now splits: 60 then 55 (set 2 gave 6 at 60). Pulldown 55, side bend now the 45 deg roman chair by default (DB 25 stays as a variant), preacher starts at 40. Shoulder press top holds at 70, pec deck 40. Leg curl was not logged last time, holds at 50. Pulldown: elbows to the back pockets, stop the set when form breaks. Warm-up stays: hips, knees, hamstrings.",
+      "session_notes": "RETURN WEEK. Wrist lifts 25% off: shoulder press 50 top / 45-40 back-off, pulldown 40, preacher 30-20-10. Rest 10-20% off: pec deck 33. Leg curl is now SINGLE-LEG (left first, the weaker side): 15 per leg. Brace on for every press, curl, pull and hold. Sharp wrist pain = stop THAT exercise and note it. Each lift goes back to its old number next time if it felt fine (RPE 8 or less, no pain).\n\nBefore the break: Back-off shoulder press now splits: 60 then 55 (set 2 gave 6 at 60). Pulldown 55, side bend now the 45 deg roman chair by default (DB 25 stays as a variant), preacher starts at 40. Shoulder press top holds at 70, pec deck 40. Leg curl was not logged last time, holds at 50. Pulldown: elbows to the back pockets, stop the set when form breaks. Warm-up stays: hips, knees, hamstrings.",
       "exercises": [
         {
           "name": "Shoulder Press - top set",
           "target_sets": 1,
           "target_reps": "5",
-          "target_weight_kg": 60,
+          "target_weight_kg": 50,
           "rest_sec": 150,
-          "notes": "Wrist return week: 60 kg (was 70). Back to 70 next time if the wrist stays quiet. Machine: 70x5 at RPE 9 on 11-23 -> hold 70 until it is RPE 7, then 75. Barbell/DB variants: weights do not carry.",
+          "notes": "Return week (wrist lift, 25% off): 50 kg (was 70). Back to the old target next time if it felt fine. Machine: 70x5 at RPE 9 on 11-23 -> hold 70 until it is RPE 7, then 75. Barbell/DB variants: weights do not carry.",
           "variants": [
             "Machine shoulder press",
             "Barbell OHP in rack",
@@ -46,9 +46,9 @@
           "name": "Shoulder Press - back-off",
           "target_sets": 2,
           "target_reps": "8",
-          "target_weight_kg": 50,
+          "target_weight_kg": 45,
           "rest_sec": 90,
-          "notes": "Wrist return week: 50 kg (was 60). Back to 60 next time if the wrist stays quiet. Machine: 60 gave 8 then 6 at RPE 10 on 11-23. Different weight per set (your idea, and right): set 1 stays 60 x 8, set 2 drops to 55 x 8. When set 2 at 55 is RPE 8 or less, move it back to 60.",
+          "notes": "Return week (wrist lift, 25% off): 45 kg (was 60). Back to the old target next time if it felt fine. Machine: 60 gave 8 then 6 at RPE 10 on 11-23. Different weight per set (your idea, and right): set 1 stays 60 x 8, set 2 drops to 55 x 8. When set 2 at 55 is RPE 8 or less, move it back to 60.",
           "variants": [
             "Machine shoulder press",
             "Barbell OHP in rack",
@@ -56,32 +56,41 @@
           ],
           "sets": [
             {
-              "weight_kg": 50
+              "weight_kg": 45
             },
             {
-              "weight_kg": 45
+              "weight_kg": 40
             }
           ]
         },
         {
           "name": "Seated Leg Curl",
           "target_sets": 3,
-          "target_reps": "10",
-          "target_weight_kg": 50,
+          "target_reps": "12-15",
+          "target_weight_kg": 15,
           "rest_sec": 90,
-          "notes": "50x10 all three at RPE 8 on 11-16 (you went past the 45 target) -> 50 is the target now, 55 once it is RPE 7. Lean the torso forward so the hamstrings start long. 2 s on the way up. Let the right knee set how far you curl; the stretched part at the top matters more than the squeeze.",
+          "notes": "Return week (10-20% off after the time away): 15 kg (was 20, your 12-06 log). Back to 20 next time if it felt fine. SINGLE-LEG, LEFT leg first (the weaker side on the curl: RPE 8 vs 6 on 12-06). Right then matches the reps, no more. Add reps toward 15 before adding weight. Reps are per leg.",
           "variants": [
+            "Single-leg seated curl",
             "Seated leg curl",
             "Lying leg curl"
-          ]
+          ],
+          "variant_targets": {
+            "Seated leg curl": {
+              "target_sets": 3,
+              "target_reps": "10",
+              "target_weight_kg": 45,
+              "notes": "Return week (10-20% off after the time away): 45 kg (was 50). Back to 50 next time if it felt fine. 50x10 all three at RPE 8 on 11-16 (you went past the 45 target) -> 50 is the target now, 55 once it is RPE 7. Lean the torso forward so the hamstrings start long. 2 s on the way up. Let the right knee set how far you curl; the stretched part at the top matters more than the squeeze."
+            }
+          }
         },
         {
           "name": "Lat Pulldown",
           "target_sets": 3,
           "target_reps": "10",
-          "target_weight_kg": 45,
+          "target_weight_kg": 40,
           "rest_sec": 90,
-          "notes": "Wrist return week: 45 kg (was 55). Back to 55 next time if the wrist stays quiet. 50x10 all three, clean, RPE 8 on 11-23 -> back to 55. If form breaks before 10, stop the set there and stay at 55 next time. Full stretch at the top every rep: the lats are a big part of how wide your ribcage looks. Lower lats (the back part of your side): drive the elbows down toward your back pockets, not behind you.",
+          "notes": "Return week (wrist lift, 25% off): 40 kg (was 55). Back to the old target next time if it felt fine. 50x10 all three, clean, RPE 8 on 11-23 -> back to 55. If form breaks before 10, stop the set there and stay at 55 next time. Full stretch at the top every rep: the lats are a big part of how wide your ribcage looks. Lower lats (the back part of your side): drive the elbows down toward your back pockets, not behind you.",
           "variants": [
             "Cable lat pulldown",
             "Plate loaded pulldown"
@@ -91,9 +100,9 @@
           "name": "Pec Deck Fly",
           "target_sets": 2,
           "target_reps": "12",
-          "target_weight_kg": 40,
+          "target_weight_kg": 33,
           "rest_sec": 75,
-          "notes": "2 sets. Stack goes 40 -> 47 (7 kg steps, no 45). 40x12 both sets at RPE 9 on 11-23 -> hold. When both are RPE 8 or less, set 1 goes to 47 and set 2 stays 40; set 2 follows once set 1 hits 12 at 47.",
+          "notes": "Return week (10-20% off after the time away): 33 kg (was 40). Back to the old target next time if it felt fine. 2 sets. Stack goes 40 -> 47 (7 kg steps, no 45). 40x12 both sets at RPE 9 on 11-23 -> hold. When both are RPE 8 or less, set 1 goes to 47 and set 2 stays 40; set 2 follows once set 1 hits 12 at 47.",
           "variants": [
             "Pec deck",
             "Cable fly"
@@ -116,8 +125,8 @@
             "DB side bend": {
               "target_sets": 2,
               "target_reps": "12",
-              "target_weight_kg": 25,
-              "notes": "NEW, obliques. One DB, free hand on your head. Lower toward the bell slowly (2 s), come up until you lean a little past vertical the other way. No twisting, no leaning back. 22.5x12 both sides at RPE 8 on 11-23 -> 25 kg DB. Any back twinge: stop the exercise and tell me. 45 deg version: bodyweight, hip on the pad, same rules."
+              "target_weight_kg": 17.5,
+              "notes": "Return week (wrist lift, 25% off): 17.5 kg (was 25). Back to the old target next time if it felt fine. NEW, obliques. One DB, free hand on your head. Lower toward the bell slowly (2 s), come up until you lean a little past vertical the other way. No twisting, no leaning back. 22.5x12 both sides at RPE 8 on 11-23 -> 25 kg DB. Any back twinge: stop the exercise and tell me. 45 deg version: bodyweight, hip on the pad, same rules."
             }
           }
         },
@@ -125,9 +134,9 @@
           "name": "Machine Preacher Curl (drop set)",
           "target_sets": 3,
           "target_reps": "to failure",
-          "target_weight_kg": 35,
+          "target_weight_kg": 30,
           "rest_sec": 0,
-          "notes": "Wrist return week: 35 kg (was 40). Back to 40 next time if the wrist stays quiet. First drop hit 12 at 35 on 11-23 -> start back at 40, then 25, then 15. All to failure. If the first drop is under 10 at 40, go back to 35.",
+          "notes": "Return week (wrist lift, 25% off): 30 kg (was 40). Back to the old target next time if it felt fine. First drop hit 12 at 35 on 11-23 -> start back at 40, then 25, then 15. All to failure. If the first drop is under 10 at 40, go back to 35.",
           "variants": [
             "Machine preacher",
             "DB/EZ on preacher bench",
@@ -135,13 +144,13 @@
           ],
           "sets": [
             {
-              "weight_kg": 35
+              "weight_kg": 30
             },
             {
               "weight_kg": 20
             },
             {
-              "weight_kg": 15
+              "weight_kg": 10
             }
           ]
         }
@@ -150,15 +159,15 @@
     "B": {
       "date": "2026-11-24",
       "day_type": "B",
-      "session_notes": "BACK FROM THE WRIST BREAK. Bench 67.5 top / 57.5-52.5 back-off, incline curl drop starts at 10 (10-20% under before). Hip thrust, reverse hack, cable row and woodchop unchanged. Wear the wrist brace on every pressing, curling, pulling and holding exercise. Sharp pain in the wrist = stop THAT exercise (not the session) and note it. Next time each lift goes straight back to its old number if this one felt fine (RPE 8 or less, no pain).\n\nBefore the break: Bench top 80 now for 4 reps, back-off set 1 up to 67.5, reverse hack 30 -> 35 (2x8), hip thrust holds at 40 (RPE 9), cable row starts at 15. Hip Thrust stays 2nd, right after bench: it is your main glute lift. Short on time: cut the row, never the hip thrust.",
+      "session_notes": "RETURN WEEK. Wrist lifts 25% off: bench 60 top / 50-47.5 back-off, cable row 10, incline curl drop from 10. Rest 10-20% off: hip thrust 35, reverse hack 30, woodchop 2x10 at 24. Brace on for every press, curl, pull and hold. Sharp wrist pain = stop THAT exercise and note it. Each lift goes back to its old number next time if it felt fine (RPE 8 or less, no pain).\n\nBefore the break: Bench top 80 now for 4 reps, back-off set 1 up to 67.5, reverse hack 30 -> 35 (2x8), hip thrust holds at 40 (RPE 9), cable row starts at 15. Hip Thrust stays 2nd, right after bench: it is your main glute lift. Short on time: cut the row, never the hip thrust.",
       "exercises": [
         {
           "name": "Plate Loaded Bench Press - top set",
           "target_sets": 1,
           "target_reps": "4",
-          "target_weight_kg": 67.5,
+          "target_weight_kg": 60,
           "rest_sec": 180,
-          "notes": "Wrist return week: 67.5 kg (was 80). Back to 80 next time if the wrist stays quiet. 80x3 at RPE 8 on 11-24 (was RPE 9 on 11-18). Now 80x4: earn the 4th rep before the jump to 85 (+2.5 per side, no 1.25 plates).",
+          "notes": "Return week (wrist lift, 25% off): 60 kg (was 80). Back to the old target next time if it felt fine. 80x3 at RPE 8 on 11-24 (was RPE 9 on 11-18). Now 80x4: earn the 4th rep before the jump to 85 (+2.5 per side, no 1.25 plates).",
           "variants": [
             "Plate loaded bench",
             "Chest press machine",
@@ -169,9 +178,9 @@
           "name": "Plate Loaded Bench Press - back-off",
           "target_sets": 2,
           "target_reps": "7",
-          "target_weight_kg": 57.5,
+          "target_weight_kg": 50,
           "rest_sec": 120,
-          "notes": "Wrist return week: 57.5 kg (was 67.5). Back to 67.5 next time if the wrist stays quiet. 62.5x7 both sets, RPE 7 on 11-24. Plate step is +5, so per-set: set 1 goes to 67.5 x 7, set 2 stays 62.5 x 7. When set 1 at 67.5 is RPE 8 or less, move set 2 up too. First rep of each set paused 2 s.",
+          "notes": "Return week (wrist lift, 25% off): 50 kg (was 67.5). Back to the old target next time if it felt fine. 62.5x7 both sets, RPE 7 on 11-24. Plate step is +5, so per-set: set 1 goes to 67.5 x 7, set 2 stays 62.5 x 7. When set 1 at 67.5 is RPE 8 or less, move set 2 up too. First rep of each set paused 2 s.",
           "variants": [
             "Plate loaded bench",
             "Chest press machine",
@@ -179,10 +188,10 @@
           ],
           "sets": [
             {
-              "weight_kg": 57.5
+              "weight_kg": 50
             },
             {
-              "weight_kg": 52.5
+              "weight_kg": 47.5
             }
           ]
         },
@@ -190,9 +199,9 @@
           "name": "Hip Thrust",
           "target_sets": 3,
           "target_reps": "12",
-          "target_weight_kg": 40,
+          "target_weight_kg": 35,
           "rest_sec": 90,
-          "notes": "40x12 x3 at RPE 9 on 11-24 (you went above the 35 target). Hold 40 until it is RPE 8 or less, then 45. Chin tucked, shins vertical at the top, tuck the pelvis and squeeze 2 s, stop at neutral.",
+          "notes": "Return week (10-20% off after the time away): 35 kg (was 40). Back to the old target next time if it felt fine. 40x12 x3 at RPE 9 on 11-24 (you went above the 35 target). Hold 40 until it is RPE 8 or less, then 45. Chin tucked, shins vertical at the top, tuck the pelvis and squeeze 2 s, stop at neutral.",
           "variants": [
             "Barbell hip thrust",
             "Hip thrust machine / glute drive",
@@ -202,8 +211,8 @@
             "Hip thrust machine / glute drive": {
               "target_sets": 3,
               "target_reps": "12",
-              "target_weight_kg": 40,
-              "notes": "No recent log: 40 is a starting guess, adjust on set 1 and log what you used. Chin tucked, squeeze 2 s at the top, stop at neutral."
+              "target_weight_kg": 35,
+              "notes": "Return week (10-20% off after the time away): 35 kg (was 40). Back to the old target next time if it felt fine. No recent log: 40 is a starting guess, adjust on set 1 and log what you used. Chin tucked, squeeze 2 s at the top, stop at neutral."
             }
           }
         },
@@ -212,7 +221,7 @@
           "target_sets": 2,
           "target_reps": "8",
           "rest_sec": 120,
-          "notes": "30x10 both sets at RPE 7 on 11-24 -> 35, back to 8 reps. Build to 2x10 at 35, then 40 and back to 8.",
+          "notes": "Return week (10-20% off after the time away): 30 kg (was 35). Back to the old target next time if it felt fine. 30x10 both sets at RPE 7 on 11-24 -> 35, back to 8 reps. Build to 2x10 at 35, then 40 and back to 8.",
           "variants": [
             "Reverse hack squat",
             "Hack squat",
@@ -222,17 +231,17 @@
             "Hack squat": {
               "target_sets": 2,
               "target_reps": "8",
-              "target_weight_kg": 25,
-              "notes": "20x8 at RPE 6 on 10-29 -> 25 (+2.5 per side)."
+              "target_weight_kg": 20,
+              "notes": "Return week (10-20% off after the time away): 20 kg (was 25). Back to the old target next time if it felt fine. 20x8 at RPE 6 on 10-29 -> 25 (+2.5 per side)."
             }
           },
-          "target_weight_kg": 35
+          "target_weight_kg": 30
         },
         {
           "name": "Seated Row",
           "target_sets": 2,
           "target_reps": "12",
-          "target_weight_kg": 15,
+          "target_weight_kg": 10,
           "unit": "reps/side",
           "rest_sec": 60,
           "variants": [
@@ -244,20 +253,20 @@
             "Machine seated row": {
               "target_sets": 3,
               "target_reps": "12",
-              "target_weight_kg": 20,
-              "notes": "20x12 (3rd set not logged 11-18). Hold at 20 (your cap)."
+              "target_weight_kg": 15,
+              "notes": "Return week (wrist lift, 25% off): 15 kg (was 20). Back to the old target next time if it felt fine. 20x12 (3rd set not logged 11-18). Hold at 20 (your cap)."
             }
           },
-          "notes": "NEW 11-24, for the back part of your side: this row works the LOWER lats, which attach on the hip bone and the low back. Low cable, one handle, seated or half-kneeling. Start long with the shoulder pulled forward, then drive the ELBOW back and DOWN to your hip pocket, not up to the armpit. Torso stays square, no twisting to finish (that makes the obliques work too). 2 s back to the stretch. First log 11-24: 15x12 per side at RPE 9. Hold 15 until it is RPE 8 or less, then 20. 2 sets per side, so it costs about the same time as the 3 machine sets. Still the first thing to cut when short on time."
+          "notes": "Return week (wrist lift, 25% off): 10 kg (was 15). Back to the old target next time if it felt fine. NEW 11-24, for the back part of your side: this row works the LOWER lats, which attach on the hip bone and the low back. Low cable, one handle, seated or half-kneeling. Start long with the shoulder pulled forward, then drive the ELBOW back and DOWN to your hip pocket, not up to the armpit. Torso stays square, no twisting to finish (that makes the obliques work too). 2 s back to the stretch. First log 11-24: 15x12 per side at RPE 9. Hold 15 until it is RPE 8 or less, then 20. 2 sets per side, so it costs about the same time as the 3 machine sets. Still the first thing to cut when short on time."
         },
         {
           "name": "Cable Woodchop",
           "target_sets": 2,
-          "target_reps": "12",
+          "target_reps": "10",
           "unit": "reps/side",
           "target_weight_kg": 24,
           "rest_sec": 60,
-          "notes": "High to low. Your call 11-18: stay at 18-24 until the technique is solid. Turn through the ribs, back heel pivots, hips quiet.",
+          "notes": "Return week (10-20% off after the time away): 10 reps (was 12). Back to the old target next time if it felt fine. High to low. Your call 11-18: stay at 18-24 until the technique is solid. Turn through the ribs, back heel pivots, hips quiet.",
           "variants": [
             "High-to-low cable woodchop",
             "Low-to-high cable woodchop"
@@ -265,9 +274,9 @@
           "variant_targets": {
             "Low-to-high cable woodchop": {
               "target_sets": 2,
-              "target_reps": "12",
+              "target_reps": "10",
               "target_weight_kg": 24,
-              "notes": "30 then 24 at RPE 9 on 11-18. Your call: stay at 18-24 until the technique is solid."
+              "notes": "Return week (10-20% off after the time away): 10 reps (was 12). Back to the old target next time if it felt fine. 30 then 24 at RPE 9 on 11-18. Your call: stay at 18-24 until the technique is solid."
             }
           }
         },
@@ -277,7 +286,7 @@
           "target_reps": "to failure",
           "target_weight_kg": 10,
           "rest_sec": 0,
-          "notes": "Wrist return week: 10 kg (was 12.5). Back to 12.5 next time if the wrist stays quiet. Done 11-24: 10, 10, 14 reps to failure (loads not logged, assumed 12.5 -> 7.5 -> 5). Hold 12.5 -> 7.5 -> 5; log the loads next time.",
+          "notes": "Return week (wrist lift, 25% off): 10 kg (was 12.5). Back to the old target next time if it felt fine. Done 11-24: 10, 10, 14 reps to failure (loads not logged, assumed 12.5 -> 7.5 -> 5). Hold 12.5 -> 7.5 -> 5; log the loads next time.",
           "sets": [
             {
               "weight_kg": 10
@@ -295,7 +304,7 @@
     "C": {
       "date": "2026-11-24",
       "day_type": "C",
-      "session_notes": "BACK FROM THE WRIST BREAK. Pull-up top set at bodyweight (no belt), DB incline 20, hammer curl 12.5. Back extension and woodchop unchanged. Wear the wrist brace on every pressing, curling, pulling and holding exercise. Sharp pain in the wrist = stop THAT exercise (not the session) and note it. Next time each lift goes straight back to its old number if this one felt fine (RPE 8 or less, no pain).\n\nBefore the break: Back extension +2.5 (7.5); pull-up top holds at 10 (RPE 8), DB incline holds at 22.5 (3x10 but RPE 10), woodchop holds at 24 (RPE 6, next stack step unconfirmed), hammer curl holds at 15 (RPE 8). Low-to-high woodchop: yes, it is already a listed variant; it hits the obliques from the other direction, so swapping it in some weeks is fine (log it as its own variant). Back extension is glute-biased (toes out, upper back rounded) and is your lower-glute builder. Wrist + reverse curl still go in the back extension rests.",
+      "session_notes": "RETURN WEEK. Wrist lifts 25% off: pull-up top at bodyweight, back-off 2x4, DB incline 17.5, hammer curl 10. Rest 10-20% off: back extension 5, woodchop 3x10 at 24. NEW: single-leg extension 15 per leg, right first plus one extra right set. Brace on for every press, curl, pull and hold. Sharp wrist pain = stop THAT exercise and note it. Each lift goes back to its old number next time if it felt fine (RPE 8 or less, no pain).\n\nBefore the break: Back extension +2.5 (7.5); pull-up top holds at 10 (RPE 8), DB incline holds at 22.5 (3x10 but RPE 10), woodchop holds at 24 (RPE 6, next stack step unconfirmed), hammer curl holds at 15 (RPE 8). Low-to-high woodchop: yes, it is already a listed variant; it hits the obliques from the other direction, so swapping it in some weeks is fine (log it as its own variant). Back extension is glute-biased (toes out, upper back rounded) and is your lower-glute builder. Wrist + reverse curl still go in the back extension rests.",
       "exercises": [
         {
           "name": "Pull-Up Parallel Close Grip - top set",
@@ -303,31 +312,42 @@
           "target_reps": "5",
           "target_weight_kg": 0,
           "rest_sec": 90,
-          "notes": "Wrist return week: 0 kg (was 10). Back to 10 next time if the wrist stays quiet. +7.5 x5 was RPE 7 on 11-21, so +2.5 to 10. Stop the set AND the exercise on any catch in the back."
+          "notes": "Return week (wrist lift, 25% off): 0 kg (was 10). Back to the old target next time if it felt fine. +7.5 x5 was RPE 7 on 11-21, so +2.5 to 10. Stop the set AND the exercise on any catch in the back."
         },
         {
           "name": "Pull-Up Parallel Close Grip - back-off",
           "target_sets": 2,
-          "target_reps": "5",
+          "target_reps": "4",
           "target_weight_kg": 0,
           "rest_sec": 90,
-          "notes": "Bodyweight 2x5 (RPE 7 on 11-21). Holds while the top set climbs."
+          "notes": "Return week (wrist lift, 25% off): 4 reps (was 5). Back to the old target next time if it felt fine. Bodyweight 2x5 (RPE 7 on 11-21). Holds while the top set climbs."
         },
         {
           "name": "45 Back Extension (stop at neutral)",
           "target_sets": 3,
           "target_reps": "12",
-          "target_weight_kg": 7.5,
+          "target_weight_kg": 5,
           "rest_sec": 90,
-          "notes": "NOW GLUTE-BIASED: toes turned out ~30 deg, pad just below the hip crease, upper back slightly rounded, chin tucked. Drive your hips into the pad with the glutes to come up, STOP AT NEUTRAL, never arch. 3x12 with 5 kg was RPE 8 on 11-30, so hold a 7.5 kg plate for 3x12. Wrist + reverse curl superset in these rests."
+          "notes": "Return week (10-20% off after the time away): 5 kg (was 7.5). Back to the old target next time if it felt fine. NOW GLUTE-BIASED: toes turned out ~30 deg, pad just below the hip crease, upper back slightly rounded, chin tucked. Drive your hips into the pad with the glutes to come up, STOP AT NEUTRAL, never arch. 3x12 with 5 kg was RPE 8 on 11-30, so hold a 7.5 kg plate for 3x12. Wrist + reverse curl superset in these rests."
+        },
+        {
+          "name": "Single-leg Extension",
+          "target_sets": 3,
+          "target_reps": "12",
+          "target_weight_kg": 15,
+          "rest_sec": 60,
+          "variants": [
+            "Leg extension machine"
+          ],
+          "notes": "Return week (10-20% off after the time away): 15 kg (was 20, your 12-06 log). Back to 20 next time if it felt fine. RIGHT leg first (the weaker one: RPE 9 at 20 x 12 on 12-06 vs ~6 on the left). Left then does the same reps at the same weight, no more. Plus ONE extra set on the right only. 2 s squeeze at the top; stop short of any pinch at the bottom of the right knee. Reps are per leg."
         },
         {
           "name": "DB Incline Bench Press",
           "target_sets": 3,
           "target_reps": "10",
-          "target_weight_kg": 20,
+          "target_weight_kg": 17.5,
           "rest_sec": 90,
-          "notes": "Wrist return week: 20 kg (was 22.5). Back to 22.5 next time if the wrist stays quiet. Holds at 22.5: 10/10/9 at RPE 10 on 11-21. Go for 3x10 clean before adding. If this gym tops out at 20 kg DBs, stay at 20 and go for 3x12.",
+          "notes": "Return week (wrist lift, 25% off): 17.5 kg (was 22.5). Back to the old target next time if it felt fine. Holds at 22.5: 10/10/9 at RPE 10 on 11-21. Go for 3x10 clean before adding. If this gym tops out at 20 kg DBs, stay at 20 and go for 3x12.",
           "variants": [
             "DB incline",
             "Incline press machine",
@@ -337,11 +357,11 @@
         {
           "name": "Cable Woodchop",
           "target_sets": 3,
-          "target_reps": "12",
+          "target_reps": "10",
           "unit": "reps/side",
           "target_weight_kg": 24,
           "rest_sec": 60,
-          "notes": "NEW, replaces the Pallof press (a hold builds less muscle than a moving lift). High to low, arms long, turn through the ribs, back heel pivots, no arching, 2 s back up. 24 x12 on all three sets was RPE 8 on 11-21: holds at 24 until the next stack step is confirmed. Log the stack number.",
+          "notes": "Return week (10-20% off after the time away): 10 reps (was 12). Back to the old target next time if it felt fine. NEW, replaces the Pallof press (a hold builds less muscle than a moving lift). High to low, arms long, turn through the ribs, back heel pivots, no arching, 2 s back up. 24 x12 on all three sets was RPE 8 on 11-21: holds at 24 until the next stack step is confirmed. Log the stack number.",
           "variants": [
             "High-to-low cable woodchop",
             "Low-to-high cable woodchop"
@@ -351,9 +371,9 @@
           "name": "Hammer Curl",
           "target_sets": 3,
           "target_reps": "10",
-          "target_weight_kg": 12.5,
+          "target_weight_kg": 10,
           "rest_sec": 60,
-          "notes": "Wrist return week: 12.5 kg (was 15). Back to 15 next time if the wrist stays quiet. Finisher, straight sets. 17.5 stalled twice (8/8/8 at RPE 10, bad form on 11-15) -> 15 x 10 with clean form. 3x10 at 15 was RPE 9 on 11-21, holds. Back to 17.5 when all three sets hit 12.",
+          "notes": "Return week (wrist lift, 25% off): 10 kg (was 15). Back to the old target next time if it felt fine. Finisher, straight sets. 17.5 stalled twice (8/8/8 at RPE 10, bad form on 11-15) -> 15 x 10 with clean form. 3x10 at 15 was RPE 9 on 11-21, holds. Back to 17.5 when all three sets hit 12.",
           "variants": [
             "DB",
             "Rope cable"
@@ -364,15 +384,15 @@
     "D": {
       "date": "2026-11-24",
       "day_type": "D",
-      "session_notes": "BACK FROM THE WRIST BREAK, and D is next. Dips at bodyweight (or the seated dip machine if the wrist complains), face pull 40, suitcase 25 DB / 20 KB, lateral raise drop starts at 7.5. Hip thrust and leg curl unchanged. Wear the wrist brace on every pressing, curling, pulling and holding exercise. Sharp pain in the wrist = stop THAT exercise (not the session) and note it. Next time each lift goes straight back to its old number if this one felt fine (RPE 8 or less, no pain).\n\nBefore the break: Hip thrust 40 -> 45, dip 5 -> 7.5, lateral raise first drop 7.5 -> 10; seated leg curl 50 and reverse pec deck 19 hold (RPE 9), suitcase holds 30 x 75 s (RPE 9). 11-27: you switched to seated leg curl (lying pulled hair/skin, no full range) and reverse pec deck (more rear delt than face pull); both now have their own targets. Hip thrust - heavy is 3 x 8 here vs 3 x 12 on B, leave at least one day between B and D so the glutes recover. Lying Leg Curl alternates with Face Pull (curl set, face pull set, back).",
+      "session_notes": "RETURN WEEK, D is next. Wrist lifts 25% off: dips bodyweight x6, face pull 35, lateral raise drop from 7.5. Rest 10-20% off: hip thrust 35, single-leg curl 15 per leg (left first). NEW: 45 deg side bend replaces the suitcase hold (your call). Brace on for every press, curl, pull and hold. Sharp wrist pain = stop THAT exercise and note it. Each lift goes back to its old number next time if it felt fine (RPE 8 or less, no pain).\n\nBefore the break: Hip thrust 40 -> 45, dip 5 -> 7.5, lateral raise first drop 7.5 -> 10; seated leg curl 50 and reverse pec deck 19 hold (RPE 9), suitcase holds 30 x 75 s (RPE 9). 11-27: you switched to seated leg curl (lying pulled hair/skin, no full range) and reverse pec deck (more rear delt than face pull); both now have their own targets. Hip thrust - heavy is 3 x 8 here vs 3 x 12 on B, leave at least one day between B and D so the glutes recover. Lying Leg Curl alternates with Face Pull (curl set, face pull set, back).",
       "exercises": [
         {
           "name": "Hip Thrust - heavy",
           "target_sets": 3,
           "target_reps": "8",
-          "target_weight_kg": 45,
+          "target_weight_kg": 35,
           "rest_sec": 120,
-          "notes": "40 x 10/10/10 at RPE 8 (target 8) -> 45. Second glute day, heavier and fewer reps than B (B is 3 x 12). Chin tucked, shins vertical at the top, tuck the pelvis, 1 s squeeze, stop at neutral, no arching.",
+          "notes": "Return week (10-20% off after the time away): 35 kg (was 45). Back to the old target next time if it felt fine. 40 x 10/10/10 at RPE 8 (target 8) -> 45. Second glute day, heavier and fewer reps than B (B is 3 x 12). Chin tucked, shins vertical at the top, tuck the pelvis, 1 s squeeze, stop at neutral, no arching.",
           "variants": [
             "Barbell hip thrust",
             "Smith hip thrust",
@@ -382,10 +402,10 @@
         {
           "name": "Weighted Dip",
           "target_sets": 3,
-          "target_reps": "8",
+          "target_reps": "6",
           "target_weight_kg": 0,
           "rest_sec": 90,
-          "notes": "Wrist return week: 0 kg (was 7.5). Back to 7.5 next time if the wrist stays quiet. 5 kg 3x8 at RPE 7 -> 7.5. Stop at ~90 degrees elbow, slight forward lean.",
+          "notes": "Return week (wrist lift, 25% off): 0 kg (was 7.5), 6 reps (was 8). Back to the old target next time if it felt fine. 5 kg 3x8 at RPE 7 -> 7.5. Stop at ~90 degrees elbow, slight forward lean.",
           "variants": [
             "Weighted dip",
             "Seated dip machine"
@@ -394,11 +414,12 @@
         {
           "name": "Lying Leg Curl",
           "target_sets": 3,
-          "target_reps": "10-12",
-          "target_weight_kg": null,
+          "target_reps": "12-15",
+          "target_weight_kg": 15,
           "rest_sec": 60,
-          "notes": "NEW 11-20: second hamstring day. Alternate with Face Pull below: curl set, face pull set, back to the curl. No load yet: pick one for 10-12 at about RPE 7 (stop 2-3 reps short), the next plan starts from what you log. Hips pressed into the pad, 2 s on the way down. If the hamstrings are still sore from A, do 2 sets.",
+          "notes": "Return week (10-20% off after the time away): 15 kg (was 20, your 12-06 log). Back to 20 next time if it felt fine. SINGLE-LEG, LEFT leg first (the weaker side on the curl: RPE 8 vs 6 on 12-06). Right then matches the reps, no more. Add reps toward 15 before adding weight. Reps are per leg.",
           "variants": [
+            "Single-leg seated curl",
             "Lying leg curl",
             "Seated leg curl"
           ],
@@ -406,8 +427,14 @@
             "Seated leg curl": {
               "target_sets": 3,
               "target_reps": "10-12",
-              "target_weight_kg": 50,
-              "notes": "First log 11-27: 50 x 12/12/12 at RPE 9. Hold 50 until the last set is RPE 8 or less. Lean back slightly (you feel it nearer the glutes), 2 s on the way down."
+              "target_weight_kg": 45,
+              "notes": "Return week (10-20% off after the time away): 45 kg (was 50). Back to 50 next time if it felt fine. First log 11-27: 50 x 12/12/12 at RPE 9. Hold 50 until the last set is RPE 8 or less. Lean back slightly (you feel it nearer the glutes), 2 s on the way down."
+            },
+            "Lying leg curl": {
+              "target_sets": 3,
+              "target_reps": "10-12",
+              "target_weight_kg": null,
+              "notes": "NEW 11-20: second hamstring day. Alternate with Face Pull below: curl set, face pull set, back to the curl. No load yet: pick one for 10-12 at about RPE 7 (stop 2-3 reps short), the next plan starts from what you log. Hips pressed into the pad, 2 s on the way down. If the hamstrings are still sore from A, do 2 sets."
             }
           }
         },
@@ -415,9 +442,9 @@
           "name": "Face Pull",
           "target_sets": 3,
           "target_reps": "12",
-          "target_weight_kg": 40,
+          "target_weight_kg": 35,
           "rest_sec": 60,
-          "notes": "Wrist return week: 40 kg (was 45). Back to 45 next time if the wrist stays quiet. 40x12 was RPE 7 -> 45 (you have used 45 before). Alternate with the Lying Leg Curl above.",
+          "notes": "Return week (wrist lift, 25% off): 35 kg (was 45). Back to the old target next time if it felt fine. 40x12 was RPE 7 -> 45 (you have used 45 before). Alternate with the Lying Leg Curl above.",
           "variants": [
             "Cable rope face pull",
             "Reverse pec deck"
@@ -426,29 +453,30 @@
             "Reverse pec deck": {
               "target_sets": 3,
               "target_reps": "12",
-              "target_weight_kg": 19,
-              "notes": "First log 11-27: 19 x 12/12/12 at RPE 9. Hold 19 until the last set is RPE 8 or less."
+              "target_weight_kg": 12,
+              "notes": "Return week (wrist lift, 25% off): 12 kg (was 19). Back to the old target next time if it felt fine. First log 11-27: 19 x 12/12/12 at RPE 9. Hold 19 until the last set is RPE 8 or less."
             }
           }
         },
         {
-          "name": "Suitcase Hold (straps)",
-          "target_sets": 3,
-          "target_reps": "75",
-          "target_weight_kg": 25,
+          "name": "Side Bend",
+          "target_sets": 2,
+          "target_reps": "10-15",
+          "unit": "reps/side",
+          "target_weight_kg": 0,
           "rest_sec": 60,
-          "notes": "Wrist return week: 25 kg (was 30). Back to 30 next time if the wrist stays quiet. 3 sets for the obliques. 30 kg x 75 s per side was RPE 9 (11-27): hold 75 s. If the gym has no 30, hold 27.5 for 75 s (log the weight). Stand tall, do not lean away from the bell. This also loads the quadratus lumborum, the deep muscle on the back part of your side, on the side opposite the bell.",
+          "notes": "Your pick (12-06): roman chair side-on, arms crossed on the chest. Bodyweight 10 + 10 at RPE 10 on the wrist day. Build to 15, then a plate on the chest. Slow down, lift with the side of the waist, stop at straight. Reps are per side.",
           "variants": [
-            "DB",
-            "Kettlebell"
+            "45 deg side bend (roman chair)",
+            "DB side bend",
+            "Cable side bend"
           ],
-          "unit": "s/side",
           "variant_targets": {
-            "Kettlebell": {
-              "target_sets": 3,
-              "target_reps": "75",
-              "target_weight_kg": 20,
-              "notes": "24 kg x 60 s at RPE 6 on 10-30 -> 75 s."
+            "DB side bend": {
+              "target_sets": 2,
+              "target_reps": "12",
+              "target_weight_kg": 17.5,
+              "notes": "Return week (wrist lift, 25% off): 17.5 kg (was 25). Back to the old target next time if it felt fine. NEW, obliques. One DB, free hand on your head. Lower toward the bell slowly (2 s), come up until you lean a little past vertical the other way. No twisting, no leaning back. 22.5x12 both sides at RPE 8 on 11-23 -> 25 kg DB. Any back twinge: stop the exercise and tell me. 45 deg version: bodyweight, hip on the pad, same rules."
             }
           }
         },
@@ -458,7 +486,7 @@
           "target_reps": "to failure",
           "target_weight_kg": 7.5,
           "rest_sec": 0,
-          "notes": "Wrist return week: 7.5 kg (was 10). Back to 10 next time if the wrist stays quiet. 10 -> 5 -> 2.5. 7.5 gave 12/10/10 at RPE 10 (first drop hit 12), so the first load moves to 10.",
+          "notes": "Return week (wrist lift, 25% off): 7.5 kg (was 10). Back to the old target next time if it felt fine. 10 -> 5 -> 2.5. 7.5 gave 12/10/10 at RPE 10 (first drop hit 12), so the first load moves to 10.",
           "variants": [
             "DB",
             "Cable",
@@ -744,7 +772,7 @@
   "warmup_quick_note": "~4 min evening version. Couch stretch every day, plus 2 drills for that day's lifts. Never a replacement for the full block when there is time.",
   "wrist_return": {
     "since": "2026-12-20",
-    "rule": "Return week after the 2026-12-02 wrist break (2+ weeks rest, brace bought, no doctor visit). Lifts listed in restore run 10-20% under their old load. After the first A-D log of a listed lift: all sets at target reps, rpe_last_set <= 8 and no wrist pain in notes -> set its targets straight back to the restore values and delete that entry. RPE 9+ or reps short -> hold the reduced load. Wrist pain in notes -> hold and flag. Delete wrist_return when restore is empty.",
+    "rule": "Return week after the 2026-12-02 wrist break and ~3 weeks without normal training (his call): wrist-loaded lifts ~25% off, everything else 10-20% off by lift type. restore holds the pre-break targets (weights, reps, variant_targets). After the first A-D log of a listed lift: all sets at target reps, rpe_last_set <= 8 and no wrist pain in notes -> set its targets straight back to the restore values and delete that entry. RPE 9+ or reps short -> hold the reduced load. Wrist pain in notes -> hold and flag. Delete wrist_return when restore is empty.",
     "restore": {
       "A": {
         "Shoulder Press - top set": {
@@ -777,6 +805,31 @@
               "weight_kg": 15
             }
           ]
+        },
+        "Side Bend": {
+          "target_weight_kg": 0,
+          "variant_targets": {
+            "DB side bend": {
+              "target_sets": 2,
+              "target_reps": "12",
+              "target_weight_kg": 25,
+              "notes": "NEW, obliques. One DB, free hand on your head. Lower toward the bell slowly (2 s), come up until you lean a little past vertical the other way. No twisting, no leaning back. 22.5x12 both sides at RPE 8 on 11-23 -> 25 kg DB. Any back twinge: stop the exercise and tell me. 45 deg version: bodyweight, hip on the pad, same rules."
+            }
+          }
+        },
+        "Pec Deck Fly": {
+          "target_weight_kg": 40
+        },
+        "Seated Leg Curl": {
+          "target_weight_kg": 20,
+          "variant_targets": {
+            "Seated leg curl": {
+              "target_sets": 3,
+              "target_reps": "10",
+              "target_weight_kg": 50,
+              "notes": "50x10 all three at RPE 8 on 11-16 (you went past the 45 target) -> 50 is the target now, 55 once it is RPE 7. Lean the torso forward so the hamstrings start long. 2 s on the way up. Let the right knee set how far you curl; the stretched part at the top matters more than the squeeze."
+            }
+          }
         }
       },
       "B": {
@@ -794,6 +847,17 @@
             }
           ]
         },
+        "Seated Row": {
+          "target_weight_kg": 15,
+          "variant_targets": {
+            "Machine seated row": {
+              "target_sets": 3,
+              "target_reps": "12",
+              "target_weight_kg": 20,
+              "notes": "20x12 (3rd set not logged 11-18). Hold at 20 (your cap)."
+            }
+          }
+        },
         "Lying Incline DB Curl (drop set)": {
           "target_weight_kg": 12.5,
           "sets": [
@@ -807,34 +871,80 @@
               "weight_kg": 5
             }
           ]
+        },
+        "Hip Thrust": {
+          "target_weight_kg": 40,
+          "variant_targets": {
+            "Hip thrust machine / glute drive": {
+              "target_sets": 3,
+              "target_reps": "12",
+              "target_weight_kg": 40,
+              "notes": "No recent log: 40 is a starting guess, adjust on set 1 and log what you used. Chin tucked, squeeze 2 s at the top, stop at neutral."
+            }
+          }
+        },
+        "Squat Machine": {
+          "target_weight_kg": 35,
+          "variant_targets": {
+            "Hack squat": {
+              "target_sets": 2,
+              "target_reps": "8",
+              "target_weight_kg": 25,
+              "notes": "20x8 at RPE 6 on 10-29 -> 25 (+2.5 per side)."
+            }
+          }
+        },
+        "Cable Woodchop": {
+          "target_weight_kg": 24,
+          "target_reps": "12",
+          "variant_targets": {
+            "Low-to-high cable woodchop": {
+              "target_sets": 2,
+              "target_reps": "12",
+              "target_weight_kg": 24,
+              "notes": "30 then 24 at RPE 9 on 11-18. Your call: stay at 18-24 until the technique is solid."
+            }
+          }
         }
       },
       "C": {
         "Pull-Up Parallel Close Grip - top set": {
           "target_weight_kg": 10
         },
+        "Pull-Up Parallel Close Grip - back-off": {
+          "target_weight_kg": 0,
+          "target_reps": "5"
+        },
         "DB Incline Bench Press": {
           "target_weight_kg": 22.5
         },
         "Hammer Curl": {
           "target_weight_kg": 15
+        },
+        "45 Back Extension (stop at neutral)": {
+          "target_weight_kg": 7.5
+        },
+        "Cable Woodchop": {
+          "target_weight_kg": 24,
+          "target_reps": "12"
+        },
+        "Single-leg Extension": {
+          "target_weight_kg": 20
         }
       },
       "D": {
         "Weighted Dip": {
-          "target_weight_kg": 7.5
+          "target_weight_kg": 7.5,
+          "target_reps": "8"
         },
         "Face Pull": {
-          "target_weight_kg": 45
-        },
-        "Suitcase Hold (straps)": {
-          "target_weight_kg": 30,
+          "target_weight_kg": 45,
           "variant_targets": {
-            "Kettlebell": {
+            "Reverse pec deck": {
               "target_sets": 3,
-              "target_reps": "75",
-              "target_weight_kg": 24,
-              "notes": "24 kg x 60 s at RPE 6 on 10-30 -> 75 s."
+              "target_reps": "12",
+              "target_weight_kg": 19,
+              "notes": "First log 11-27: 19 x 12/12/12 at RPE 9. Hold 19 until the last set is RPE 8 or less."
             }
           }
         },
@@ -851,6 +961,31 @@
               "weight_kg": 2.5
             }
           ]
+        },
+        "Hip Thrust - heavy": {
+          "target_weight_kg": 45
+        },
+        "Lying Leg Curl": {
+          "target_weight_kg": 20,
+          "variant_targets": {
+            "Seated leg curl": {
+              "target_sets": 3,
+              "target_reps": "10-12",
+              "target_weight_kg": 50,
+              "notes": "First log 11-27: 50 x 12/12/12 at RPE 9. Hold 50 until the last set is RPE 8 or less. Lean back slightly (you feel it nearer the glutes), 2 s on the way down."
+            }
+          }
+        },
+        "Side Bend": {
+          "target_weight_kg": 0,
+          "variant_targets": {
+            "DB side bend": {
+              "target_sets": 2,
+              "target_reps": "12",
+              "target_weight_kg": 25,
+              "notes": "NEW, obliques. One DB, free hand on your head. Lower toward the bell slowly (2 s), come up until you lean a little past vertical the other way. No twisting, no leaning back. 22.5x12 both sides at RPE 8 on 11-23 -> 25 kg DB. Any back twinge: stop the exercise and tell me. 45 deg version: bodyweight, hip on the pad, same rules."
+            }
+          }
         }
       }
     }
