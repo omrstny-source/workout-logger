@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-23",
+  "day_type": "B",
+  "planned_date": "2026-11-24",
+  "exercises": [
+    {
+      "name": "Plate Loaded Bench Press - top set",
+      "target_sets": 1,
+      "target_reps": "4",
+      "target_weight_kg": 60,
+      "sets": [
+        {
+          "set": 1,
+          "reps": 4,
+          "weight_kg": 60
+        }
+      ],
+      "rpe_last_set": 5,
+      "variant": "Plate loaded bench",
+      "notes": ""
+    },
+    {
+      "name": "Plate Loaded Bench Press - back-off",
+      "target_sets": 2,
+      "target_reps": "7",
+      "target_weight_kg": 50,
+      "sets": [
+        {
+          "set": 1,
+          "reps": 7,
+          "weight_kg": 60
+        },
+        {
+          "set": 2,
+          "reps": 7,
+          "weight_kg": 60
+        }
+      ],
+      "rpe_last_set": 8,
+      "variant": "Plate loaded bench",
+      "notes": ""
+    },
+    {
+      "name": "Hip Thrust",
+      "target_sets": 3,
+      "target_reps": "12",
+      "target_weight_kg": 35,
+      "sets": [
+        {
+          "set": 1,
+          "reps": 12,
+          "weight_kg": 20
+        },
+        {
+          "set": 2,
+          "reps": 12,
+          "weight_kg": 20
+        },
+        {
+          "set": 3,
+          "reps": 12,
+          "weight_kg": 25
+        }
+      ],
+      "rpe_last_set": 6,
+      "variant": "Barbell hip thrust",
+      "notes": ""
+    },
+    {
+      "name": "Squat Machine",
+      "target_sets": 2,
+      "target_reps": "8",
+      "target_weight_kg": 30,
+      "sets": [
+        {
+          "set": 1,
+          "reps": 8,
+          "weight_kg": 30
+        },
+        {
+          "set": 2,
+          "reps": 8,
+          "weight_kg": 30
+        }
+      ],
+      "rpe_last_set": 7,
+      "variant": "Reverse hack squat",
+      "notes": ""
+    },
+    {
+      "name": "Seated Row",
+      "target_sets": 2,
+      "target_reps": "12",
+      "target_weight_kg": 10,
+      "sets": [
+        {
+          "set": 1,
+          "reps": 12,
+          "weight_kg": 10
+        },
+        {
+          "set": 2,
+          "reps": 12,
+          "weight_kg": 15
+        }
+      ],
+      "rpe_last_set": 7,
+      "variant": "Single-arm cable row to hip",
+      "notes": ""
+    },
+    {
+      "name": "Cable Woodchop",
+      "target_sets": 2,
+      "target_reps": "10",
+      "target_weight_kg": 24,
+      "sets": [
+        {
+          "set": 1,
+          "reps": 12,
+          "weight_kg": 24
+        },
+        {
+          "set": 2,
+          "reps": 12,
+          "weight_kg": 18
+        }
+      ],
+      "rpe_last_set": 8,
+      "variant": "High-to-low cable woodchop",
+      "notes": ""
+    },
+    {
+      "name": "Lying Incline DB Curl (drop set)",
+      "target_sets": 3,
+      "target_reps": "to failure",
+      "target_weight_kg": 10,
+      "sets": [
+        {
+          "set": 1,
+          "reps": 12,
+          "weight_kg": 10
+        },
+        {
+          "set": 2,
+          "reps": 10,
+          "weight_kg": 7.5
+        },
+        {
+          "set": 3,
+          "reps": 12,
+          "weight_kg": 5
+        }
+      ],
+      "rpe_last_set": 10,
+      "notes": ""
+    }
+  ],
+  "warmup_completed": [
+    "Couch stretch",
+    "90/90 push-up",
+    "Elevated pancake"
+  ],
+  "warmup_mode": "quick",
+  "session_notes": "trying new hip thrust machine, trying new row machine, you need to improve the PR tracking its not working great it should track highest weight and highest overall moved weight on the specific excersize and highest reps but with highest weight because having pr by doing lot of low weight is weird",
+  "duration_min": 56
+}
